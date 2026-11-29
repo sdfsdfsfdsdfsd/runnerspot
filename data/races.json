@@ -11665,7 +11665,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41741",
@@ -11940,7 +11940,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41867",
@@ -11987,7 +11987,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41710",
@@ -12349,7 +12349,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41914",
@@ -12548,7 +12548,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41806",
@@ -12596,7 +12596,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41940",
@@ -12616,7 +12616,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41919",
@@ -12808,9 +12808,9 @@
    "site": "http://www.chocorun.kr/",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41988",
@@ -12868,7 +12868,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-11",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41900",
@@ -13201,7 +13201,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41626",
@@ -13262,7 +13262,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-11-28"
+   "enrichedAt": "2026-11-29"
   },
   {
    "id": "rr41875",
