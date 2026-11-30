@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "count": 704,
+ "updated": "2026-11-30",
+ "count": 711,
  "races": [
   {
    "id": "rr41182",
@@ -12454,7 +12454,7 @@
    "place": "금산세계인삼엑스포주차장",
    "host": "전국마라톤협회",
    "phone": "042-",
-   "site": "http://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
+   "site": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
    "status": null,
    "kind": "로드"
   },
@@ -12711,6 +12711,23 @@
    "regStart": "2027-01-17",
    "poster": "posters/rr41957.webp",
    "enrichedAt": "2026-11-27"
+  },
+  {
+   "id": "rr41996",
+   "date": "2027-01-24",
+   "name": "스노우 트레일 런 태백 2027",
+   "dist": [
+    "17k",
+    "30k"
+   ],
+   "sido": "강원",
+   "region": "강원",
+   "place": "태백 고원체육관",
+   "host": "태백철인3종협회",
+   "phone": "010-5605-9059",
+   "site": "http://snowtrail.kr",
+   "status": null,
+   "kind": "트레일"
   },
   {
    "id": "rr41987",
@@ -13165,6 +13182,23 @@
    "enrichedAt": "2026-11-19"
   },
   {
+   "id": "rr42002",
+   "date": "2027-03-14",
+   "name": "제15회 산불예방 남산 우정마라톤",
+   "dist": [
+    "15K",
+    "8K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "장충단공원 (장충단 야구장 앞",
+   "host": "(사)한국산악마라톤연맹",
+   "phone": "02-424-2195",
+   "site": "http://koreatrail.net",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41986",
    "date": "2027-03-14",
    "name": "제28회 이천 도자기 마라톤",
@@ -13283,6 +13317,23 @@
    "kind": "로드"
   },
   {
+   "id": "rr41997",
+   "date": "2027-04-03",
+   "name": "장수트레일레이스 Spring 노스페이스",
+   "dist": [
+    "JTR 70",
+    "JTR 38P"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "장수종합경기장",
+   "host": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "site": "http://rocknrun.kr",
+   "status": null,
+   "kind": "트레일"
+  },
+  {
    "id": "rr41984",
    "date": "2027-04-04",
    "name": "2027 영주소백산마라톤",
@@ -13346,7 +13397,7 @@
   },
   {
    "id": "rr41930",
-   "date": "2027-04-11",
+   "date": "2027-04-18",
    "name": "제6회 산악울트라 UTMB,ITRA",
    "dist": [
     "90K",
@@ -13529,11 +13580,81 @@
    "sido": "서울",
    "region": "서울",
    "place": "여의도(한강) 물빛광장",
-   "host": "세계일보, (사)한국마라톤협회",
+   "host": "(사)한국마라톤협회",
    "phone": "02-2647-4488",
    "site": "http://amarunsb.com/",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr42000",
+   "date": "2027-07-18",
+   "name": "2027 쿨밸리트레일레이스",
+   "dist": [
+    "18K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "장수종합경기장",
+   "host": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "site": "http://rocknrun.kr",
+   "status": null,
+   "kind": "트레일"
+  },
+  {
+   "id": "rr42001",
+   "date": "2027-08-14",
+   "name": "2027 장수 나이트 트레일",
+   "dist": [
+    "38K",
+    "14K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "장수종합경기장",
+   "host": "락앤런",
+   "phone": "063-353-2025",
+   "site": "http://rocknrun.kr",
+   "status": null,
+   "kind": "트레일"
+  },
+  {
+   "id": "rr42003",
+   "date": "2027-08-15",
+   "name": "제40회 김완기배 UTMB지리산 종주",
+   "dist": [
+    "42K",
+    "40K",
+    "34K",
+    "21K"
+   ],
+   "sido": "전남",
+   "region": "전라",
+   "place": "화엄사,중산리,중산리",
+   "host": "(사)한국산악마라톤목포연맹",
+   "phone": "010-3631-1413",
+   "site": "http://koreatrail.net",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr41998",
+   "date": "2027-09-25",
+   "name": "장수트레일레이스 Fall with 노스페이스",
+   "dist": [
+    "100K",
+    "JTR Miler",
+    "JTR 40J"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "장수종합경기장",
+   "host": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "site": "http://rocknrun.kr",
+   "status": null,
+   "kind": "트레일"
   },
   {
    "id": "rr41950",
