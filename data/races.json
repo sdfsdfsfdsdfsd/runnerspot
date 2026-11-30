@@ -12075,12 +12075,14 @@
    "host": "정읍시육상연맹",
    "phone": "010-4654-0495",
    "site": "http://love.myrunup.kr",
-   "status": null,
+   "status": "closed",
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41888.webp",
-   "enrichedAt": "2026-11-08"
+   "enrichedAt": "2026-11-30",
+   "regStart": "2026-11-24",
+   "regEnd": "2026-10-21"
   },
   {
    "id": "rr41851",
@@ -12727,7 +12729,11 @@
    "phone": "010-5605-9059",
    "site": "http://snowtrail.kr",
    "status": null,
-   "kind": "트레일"
+   "kind": "트레일",
+   "fetchedWith": "http",
+   "poster": "posters/rr41996.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41987",
@@ -12885,7 +12891,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-11",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41900",
@@ -13195,8 +13201,14 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": null,
-   "kind": "로드"
+   "status": "open",
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "regStart": "2026-10-10",
+   "regEnd": "2026-12-09",
+   "poster": "posters/rr42002.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41986",
@@ -13235,7 +13247,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41626",
@@ -13296,7 +13308,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41875",
@@ -13331,7 +13343,12 @@
    "phone": "063-353-2025",
    "site": "http://rocknrun.kr",
    "status": null,
-   "kind": "트레일"
+   "kind": "트레일",
+   "fetchedWith": "http",
+   "startTime": "11:00",
+   "poster": "posters/rr41997.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41984",
