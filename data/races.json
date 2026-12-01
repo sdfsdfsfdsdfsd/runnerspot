@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30",
- "count": 711,
+ "updated": "2026-12-01",
+ "count": 717,
  "races": [
   {
    "id": "rr41182",
@@ -12079,10 +12079,10 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "poster": "posters/rr41888.webp",
-   "enrichedAt": "2026-11-30",
    "regStart": "2026-11-24",
-   "regEnd": "2026-10-21"
+   "regEnd": "2026-10-21",
+   "poster": "posters/rr41888.webp",
+   "enrichedAt": "2026-11-30"
   },
   {
    "id": "rr41851",
@@ -12731,8 +12731,8 @@
    "status": null,
    "kind": "트레일",
    "fetchedWith": "http",
-   "poster": "posters/rr41996.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr41996.webp",
    "enrichedAt": "2026-11-30"
   },
   {
@@ -13188,6 +13188,22 @@
    "enrichedAt": "2026-11-19"
   },
   {
+   "id": "rr42005",
+   "date": "2027-03-14",
+   "name": "2027성주참외전국마라톤",
+   "dist": [
+    "추후안내"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "성주별고을운동장",
+   "host": "성주군체육회",
+   "phone": "054-931-1414",
+   "site": "http://sjmelon.kr",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr42002",
    "date": "2027-03-14",
    "name": "제15회 산불예방 남산 우정마라톤",
@@ -13204,10 +13220,10 @@
    "status": "open",
    "kind": "로드",
    "fetchedWith": "browser",
+   "enrichedBy": "text",
    "regStart": "2026-10-10",
    "regEnd": "2026-12-09",
    "poster": "posters/rr42002.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-11-30"
   },
   {
@@ -13224,6 +13240,24 @@
    "host": "이천시체육회",
    "phone": "042-638-1080",
    "site": "http://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr42010",
+   "date": "2027-03-14",
+   "name": "제2회 청춘레이스",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "우이천 다목적광장",
+   "host": "행복한가",
+   "phone": "02-877-3335",
+   "site": "http://youngrace.kr/",
    "status": null,
    "kind": "로드"
   },
@@ -13269,6 +13303,43 @@
    "enrichedBy": "text",
    "poster": "posters/rr41626.webp",
    "enrichedAt": "2026-11-18"
+  },
+  {
+   "id": "rr42009",
+   "date": "2027-03-27",
+   "name": "제12회 김대중 평화 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "뚝섬한강공원 수변무대",
+   "host": "김대중재단",
+   "phone": "02-569-5551",
+   "site": "http://kdjrun.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr42007",
+   "date": "2027-03-27",
+   "name": "제24회 태화강 국제 마라톤",
+   "dist": [
+    "Full",
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "울산",
+   "region": "경상",
+   "place": "태화강 국가정원 야외공연장",
+   "host": "(주)울산매일신문사",
+   "phone": "052-271-8701",
+   "site": "http://www.ulsanmaeilmara.com",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41980",
@@ -13345,9 +13416,9 @@
    "status": null,
    "kind": "트레일",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "11:00",
    "poster": "posters/rr41997.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-11-30"
   },
   {
@@ -13411,6 +13482,24 @@
    "enrichedBy": "text",
    "poster": "posters/rr41970.webp",
    "enrichedAt": "2026-11-11"
+  },
+  {
+   "id": "rr42008",
+   "date": "2027-04-18",
+   "name": "2027 나눔 레이스 인 용인",
+   "dist": [
+    "10K",
+    "5K",
+    "15K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "세리박 위드 용인",
+   "host": "한국장애인문화협회 등",
+   "phone": "070-7722-1290",
+   "site": "http://nanumrun.or.kr/main.php",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41930",
@@ -13540,7 +13629,7 @@
   {
    "id": "rr41964",
    "date": "2027-05-16",
-   "name": "제39회지리산UTMB INDEX 및 ITRA",
+   "name": "제39회지리산UTMB INDEX/ITRA국제",
    "dist": [
     "48K",
     "40K",
@@ -13549,7 +13638,7 @@
    ],
    "sido": "광주",
    "region": "전라",
-   "place": "화엄사주차징",
+   "place": "화엄사주차징 성삼재 중산리",
    "host": "(사)한국산악마라톤전남광주연맹",
    "phone": "010-3631-1413",
    "site": "http://koreatrail.net",
@@ -13583,6 +13672,24 @@
    "startTime": "17:00",
    "poster": "posters/rr41992.webp",
    "enrichedAt": "2026-11-26"
+  },
+  {
+   "id": "rr42011",
+   "date": "2027-05-23",
+   "name": "제4회 마스터즈 하프 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "뚝섬한강공원 수변무대",
+   "host": "(사)사회안전예방중앙회",
+   "phone": "02-2636-6543",
+   "site": "http://mastershalf.kr/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41968",
@@ -13639,21 +13746,21 @@
   {
    "id": "rr42003",
    "date": "2027-08-15",
-   "name": "제40회 김완기배 UTMB지리산 종주",
+   "name": "제40회UTMBINDEX/ITRA 지리산 종주",
    "dist": [
-    "42K",
+    "48K",
     "40K",
     "34K",
     "21K"
    ],
    "sido": "전남",
    "region": "전라",
-   "place": "화엄사,중산리,중산리",
+   "place": "화엄사 성삼재 중산리",
    "host": "(사)한국산악마라톤목포연맹",
    "phone": "010-3631-1413",
    "site": "http://koreatrail.net",
    "status": null,
-   "kind": "로드"
+   "kind": "울트라"
   },
   {
    "id": "rr41998",
