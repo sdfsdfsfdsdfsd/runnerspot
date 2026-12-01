@@ -11940,7 +11940,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41867",
@@ -11987,7 +11987,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41710",
@@ -12351,7 +12351,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41914",
@@ -12550,7 +12550,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41806",
@@ -12598,7 +12598,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41940",
@@ -12618,7 +12618,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41919",
@@ -12891,7 +12891,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-11",
-   "enrichedAt": "2026-11-30"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41900",
@@ -13201,7 +13201,12 @@
    "phone": "054-931-1414",
    "site": "http://sjmelon.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regEnd": "2027-01-14",
+   "poster": "posters/rr42005.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr42002",
@@ -13258,8 +13263,12 @@
    "host": "행복한가",
    "phone": "02-877-3335",
    "site": "http://youngrace.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-03-07",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41995",
@@ -13281,7 +13290,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-11-30"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41626",
@@ -13319,8 +13328,12 @@
    "host": "김대중재단",
    "phone": "02-569-5551",
    "site": "http://kdjrun.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-03-21",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr42007",
@@ -13339,7 +13352,11 @@
    "phone": "052-271-8701",
    "site": "http://www.ulsanmaeilmara.com",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "poster": "posters/rr42007.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41980",
@@ -13379,7 +13396,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-11-30"
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41875",
@@ -13499,7 +13516,11 @@
    "phone": "070-7722-1290",
    "site": "http://nanumrun.or.kr/main.php",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42008.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41930",
@@ -13688,8 +13709,17 @@
    "host": "(사)사회안전예방중앙회",
    "phone": "02-2636-6543",
    "site": "http://mastershalf.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "price": {
+    "하프": 50000
+   },
+   "regStart": "2027-05-16",
+   "startTime": "08:00",
+   "poster": "posters/rr42011.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-01"
   },
   {
    "id": "rr41968",
