@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "count": 717,
  "races": [
   {
@@ -12324,7 +12324,7 @@
    "host": "(사)이순신백의종군길마라톤",
    "phone": "010-3770-0910",
    "site": "http://yssmarathon.com",
-   "status": "soon",
+   "status": "closed",
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
@@ -13203,9 +13203,9 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regEnd": "2027-01-14",
    "poster": "posters/rr42005.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-01"
   },
   {
@@ -13260,14 +13260,14 @@
    "sido": "경기",
    "region": "경기·인천",
    "place": "우이천 다목적광장",
-   "host": "행복한가",
+   "host": "행복한가게",
    "phone": "02-877-3335",
    "site": "http://youngrace.kr/",
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
-   "regStart": "2027-03-07",
    "enrichedBy": "text",
+   "regStart": "2027-03-07",
    "enrichedAt": "2026-12-01"
   },
   {
@@ -13331,8 +13331,8 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
-   "regStart": "2027-03-21",
    "enrichedBy": "text",
+   "regStart": "2027-03-21",
    "enrichedAt": "2026-12-01"
   },
   {
@@ -13354,8 +13354,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "poster": "posters/rr42007.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42007.webp",
    "enrichedAt": "2026-12-01"
   },
   {
@@ -13518,8 +13518,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42008.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42008.webp",
    "enrichedAt": "2026-12-01"
   },
   {
@@ -13712,13 +13712,13 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "price": {
     "하프": 50000
    },
    "regStart": "2027-05-16",
    "startTime": "08:00",
    "poster": "posters/rr42011.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-01"
   },
   {
