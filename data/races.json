@@ -11940,7 +11940,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41867",
@@ -11987,7 +11987,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41710",
@@ -12286,7 +12286,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41966.webp",
-   "enrichedAt": "2026-11-10"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41935",
@@ -12351,7 +12351,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41914",
@@ -12550,7 +12550,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41806",
@@ -12598,7 +12598,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41940",
@@ -12618,7 +12618,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41919",
@@ -12891,7 +12891,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-11",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41900",
@@ -13268,7 +13268,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41995",
@@ -13290,7 +13290,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41626",
@@ -13333,7 +13333,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr42007",
@@ -13396,7 +13396,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr41875",
@@ -13498,7 +13498,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41970.webp",
-   "enrichedAt": "2026-11-11"
+   "enrichedAt": "2026-12-03"
   },
   {
    "id": "rr42008",
