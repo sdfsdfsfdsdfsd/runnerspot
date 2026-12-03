@@ -12890,7 +12890,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-11",
-   "enrichedAt": "2026-12-03"
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr41900",
@@ -13267,7 +13267,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-03"
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr41995",
@@ -13289,7 +13289,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-03"
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr41626",
@@ -13332,7 +13332,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-03"
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr42007",
@@ -13395,7 +13395,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-03"
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr41875",
