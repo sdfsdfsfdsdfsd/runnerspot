@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "count": 717,
  "races": [
   {
@@ -11970,26 +11970,6 @@
    "enrichedAt": "2026-11-19"
   },
   {
-   "id": "rr41744",
-   "date": "2026-12-06",
-   "name": "2026 대전보문산트레일",
-   "dist": [
-    "10K",
-    "15K"
-   ],
-   "sido": "대전",
-   "region": "충청",
-   "place": "오월드 주차장",
-   "host": "명품/파브코리아",
-   "phone": "010-3526-9120",
-   "site": "http://www.mtrailrun.kr/",
-   "status": null,
-   "kind": "트레일",
-   "fetchedWith": "http",
-   "enrichedBy": "text",
-   "enrichedAt": "2026-12-03"
-  },
-  {
    "id": "rr41710",
    "date": "2026-12-06",
    "name": "2026 부산브릿지 마라톤",
@@ -12616,6 +12596,25 @@
    "site": "http://r.dgrunner.co.kr",
    "status": null,
    "kind": "로드",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-03"
+  },
+  {
+   "id": "rr41744",
+   "date": "2027-01-09",
+   "name": "2027 서울 불암산트레일",
+   "dist": [
+    "12K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "불암산자연공원관리사무소",
+   "host": "명품/파브코리아",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-03"
