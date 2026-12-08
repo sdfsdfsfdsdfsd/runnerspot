@@ -12614,7 +12614,11 @@
    "phone": "031-213-4749",
    "site": "http://comport.kr/sub/NEVERSTOP/index.html",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42027.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41744",
@@ -12870,8 +12874,8 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "regStart": "2027-02-11",
-   "enrichedAt": "2026-12-07"
+   "regStart": "2027-02-14",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41988",
@@ -13028,7 +13032,11 @@
    "phone": "02-2031-1935",
    "site": "http://runable.me",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "poster": "posters/rr42015.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41918",
@@ -13093,7 +13101,11 @@
    "phone": "063-230-9100",
    "site": "http://jbrun31.com",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "poster": "posters/rr42019.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41963",
@@ -13195,8 +13207,12 @@
    "host": "안중근청년아카데미",
    "phone": "02-336-1588",
    "site": "http://ajgrun.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-02-28",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41949",
@@ -13339,7 +13355,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-07"
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41995",
@@ -13361,7 +13377,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-07"
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41626",
@@ -13400,7 +13416,11 @@
    "phone": "010-4985-5878",
    "site": "http://asanhope2027.imweb.me/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42020.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr42009",
@@ -13422,7 +13442,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-07"
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr42007",
@@ -13462,7 +13482,11 @@
    "phone": "010-6328-4600",
    "site": "http://ccpmarathon.kr/spring",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42014.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41980",
@@ -13502,7 +13526,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-07"
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41875",
@@ -13537,8 +13561,18 @@
    "host": "(주)비즈한국, 런앤런",
    "phone": "070-7706-1011",
    "site": "http://www.burningrun.co.kr",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "price": {
+    "10km": 50000,
+    "5km": 45000
+   },
+   "regStart": "2027-01-04",
+   "regEnd": "2027-03-02",
+   "poster": "posters/rr42013.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41997",
@@ -13685,7 +13719,11 @@
    "phone": "010-8653-8610",
    "site": "http://www.cuk-sports.com/",
    "status": null,
-   "kind": "트레일"
+   "kind": "트레일",
+   "fetchedWith": "http",
+   "poster": "posters/rr42021.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr41627",
@@ -13916,7 +13954,10 @@
    "phone": "010-5944-2686",
    "site": "http://www.runmp.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-08"
   },
   {
    "id": "rr42000",
