@@ -1,17 +1,15 @@
-2026-12-08 16:44 실행
+2026-12-09 15:26 실행
 roadrun 2026: 응답 893,364바이트, 표 행 1266개
 roadrun 2026: 612개
 roadrun 2027: 응답 129,159바이트, 표 행 186개
 roadrun 2027: 72개
    중간 저장 완료: 대회 목록 업데이트
 ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 진행
-상세 정리 대상 40개 중 40개 진행
+상세 정리 대상 34개 중 34개 진행
  - 2026-12-19 2026금산 송년 무료 초청 마라톤 축제
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-01-04 2027 네버스탑 1500K 돌파 팀 마라톤
-   → poster
  - 2027-01-10 2027 전마협 새해 동계 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -36,10 +34,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-02-28 2027 고구려마라톤
-   → poster
- - 2027-02-28 전북특별자치도 3.1절 마라톤
-   → poster
  - 2027-03-01 2027 머니투데이방송 삼일절 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -48,8 +42,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-03-07 제15회 안중근 평화 마라톤
-   → regStart
  - 2027-03-13 2027 금산 인삼 웰빙 마라톤대회
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -58,22 +50,14 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-03-21 2027 아산희망나눔 마라톤
-   → poster
- - 2027-03-27 제2회 입춘대길 춘천소양강마라톤
-   → poster
  - 2027-03-28 제3회 영광광풍마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-04-03 버닝런 2027
-   → price, regStart, poster
  - 2027-04-10 제16회 양천마라톤대회
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://ycrun.com/"
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-04-18 제4회 무등산더블하트국제트레일런
-   → poster
  - 2027-04-25 2027 통일기원포항마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.phrun.c
@@ -94,8 +78,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.bsama.c
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-06-13 제23회 영덕해변전국마라톤
-   → 찾은 정보 없음
  - 2026-12-12 2026 소년소녀 가장 돕기 기부런
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://gibukidsrun
@@ -124,12 +106,18 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
    실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-01-10 제19회 제천의림지삼한초록길 알몸마라톤
+   → regStart, poster
  - 2027-02-20 2027 낭만러너마라톤
    → regStart
  - 2027-02-27 희망드림 제24회 동계 국제마라톤대회
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://dkrun.co.kr
    실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-02-28 2027 정읍동학마라톤
+   → regStart, poster
+ - 2027-03-07 제15회 안중근 평화 마라톤
+   → regStart
  - 2027-03-14 제2회 청춘레이스
    → regStart
  - 2027-03-20 2027 제11회 포항철강마라톤
