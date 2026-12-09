@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "count": 727,
  "races": [
   {
@@ -12616,8 +12616,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42027.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42027.webp",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13034,8 +13034,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "poster": "posters/rr42015.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42015.webp",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13103,8 +13103,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "poster": "posters/rr42019.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42019.webp",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13210,8 +13210,8 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
-   "regStart": "2027-02-28",
    "enrichedBy": "text",
+   "regStart": "2027-02-28",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13418,8 +13418,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42020.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42020.webp",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13484,8 +13484,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42014.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42014.webp",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13564,6 +13564,7 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "price": {
     "10km": 50000,
     "5km": 45000
@@ -13571,7 +13572,6 @@
    "regStart": "2027-01-04",
    "regEnd": "2027-03-02",
    "poster": "posters/rr42013.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-08"
   },
   {
@@ -13721,8 +13721,8 @@
    "status": null,
    "kind": "트레일",
    "fetchedWith": "http",
-   "poster": "posters/rr42021.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42021.webp",
    "enrichedAt": "2026-12-08"
   },
   {
