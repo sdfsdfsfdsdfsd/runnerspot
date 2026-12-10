@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "count": 727,
+ "updated": "2026-12-10",
+ "count": 733,
  "races": [
   {
    "id": "rr41182",
@@ -9675,7 +9675,7 @@
   {
    "id": "rr41889",
    "date": "2026-11-07",
-   "name": "평화의섬 2026 국무총리기국제생활체육구간 마라톤",
+   "name": "평화의섬 2026 국무총리기 생활체육구간마라톤",
    "dist": [
     "구간마라톤"
    ],
@@ -10882,7 +10882,7 @@
   {
    "id": "rr41558",
    "date": "2026-11-15",
-   "name": "제3회 무등산더블하트국제트레일런대회 추가접수",
+   "name": "제3회 무등산더블하트국제트레일런",
    "dist": [
     "16K",
     "36K",
@@ -11328,7 +11328,7 @@
   {
    "id": "rr41908",
    "date": "2026-11-22",
-   "name": "부산항일학생의거86주년기념 부산시민이어달리기",
+   "name": "부산항일학생의거86주년 부산시민이어달리기",
    "dist": [
     "이어달리기16키로"
    ],
@@ -12347,7 +12347,7 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": "open",
+   "status": "closed",
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedBy": "text",
@@ -12933,6 +12933,25 @@
    "enrichedAt": "2026-11-19"
   },
   {
+   "id": "rr42035",
+   "date": "2027-02-21",
+   "name": "2027 고구려마라톤",
+   "dist": [
+    "Full",
+    "Half",
+    "10K",
+    "32K 코스"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "성북구 우이천 다목적광장",
+   "host": "러너블 주식회사",
+   "phone": "02-2031-1935",
+   "site": "http://runable.me",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41878",
    "date": "2027-02-21",
    "name": "2027 전마협 청주 무심천 투데이 마라톤",
@@ -13154,6 +13173,24 @@
    "kind": "로드"
   },
   {
+   "id": "rr42039",
+   "date": "2027-03-06",
+   "name": "2027 안양천 새봄맞이 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "신정교 하부 영롱이 억새구장",
+   "host": "(사)국민성공시대",
+   "phone": "02-569-5551",
+   "site": "http://new-spring.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41959",
    "date": "2027-03-07",
    "name": "2027 무주 반딧불 하프 마라톤",
@@ -13309,7 +13346,7 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": "open",
+   "status": "closed",
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedBy": "text",
@@ -13479,7 +13516,7 @@
    "region": "강원",
    "place": "강원춘천시 소양강댐 하류주차장",
    "host": "강원도민일보",
-   "phone": "010-6328-4600",
+   "phone": "033-260-9351",
    "site": "http://ccpmarathon.kr/spring",
    "status": null,
    "kind": "로드",
@@ -13618,6 +13655,25 @@
    "enrichedAt": "2026-11-21"
   },
   {
+   "id": "rr42040",
+   "date": "2027-04-10",
+   "name": "2027 월드런 마라톤 페스타",
+   "dist": [
+    "Full",
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "충남",
+   "region": "충청",
+   "place": "금산세계인삼엑스포광장",
+   "host": "전국마라톤협회",
+   "phone": "042-",
+   "site": "http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41977",
    "date": "2027-04-10",
    "name": "제16회 양천마라톤대회",
@@ -13635,6 +13691,22 @@
    "site": "http://ycrun.com",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr42034",
+   "date": "2027-04-10",
+   "name": "제23회 청남대울트라마라톤대회",
+   "dist": [
+    "100K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "청남대",
+   "host": "청남대울트라마라톤조직위",
+   "phone": "010-2402-3604",
+   "site": "http://cndu.kr",
+   "status": null,
+   "kind": "울트라"
   },
   {
    "id": "rr41970",
@@ -13659,6 +13731,24 @@
    "enrichedAt": "2026-12-03"
   },
   {
+   "id": "rr42037",
+   "date": "2027-04-11",
+   "name": "제2회 안양천 벚꽃 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "안양천 영롱이 억새구장",
+   "host": "(사)대한생활체육연맹",
+   "phone": "02-2636-7775",
+   "site": "http://flowerrun.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41930",
    "date": "2027-04-17",
    "name": "제6회 산악울트라 UTMB,ITRA",
@@ -13672,7 +13762,7 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": "open",
+   "status": "closed",
    "kind": "울트라",
    "fetchedWith": "browser",
    "enrichedBy": "text",
@@ -13843,7 +13933,7 @@
    "host": "(사)한국산악마라톤전남광주연맹",
    "phone": "010-3631-1413",
    "site": "http://koreatrail.net",
-   "status": "open",
+   "status": "closed",
    "kind": "울트라",
    "fetchedWith": "browser",
    "enrichedBy": "text",
@@ -13873,6 +13963,24 @@
    "startTime": "17:00",
    "poster": "posters/rr41992.webp",
    "enrichedAt": "2026-11-26"
+  },
+  {
+   "id": "rr42038",
+   "date": "2027-05-22",
+   "name": "제2회 안양천 장미꽃 축제 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "신정교 하부 영롱이 억새구장",
+   "host": "(사)대한생활체육연맹",
+   "phone": "02-2636-7775",
+   "site": "http://roserun.kr/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42011",
