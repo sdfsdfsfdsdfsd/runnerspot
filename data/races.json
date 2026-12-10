@@ -12135,7 +12135,7 @@
    },
    "startTime": "08:00",
    "poster": "posters/rr41866.webp",
-   "enrichedAt": "2026-11-18"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41936",
@@ -12244,7 +12244,7 @@
    "enrichedBy": "text",
    "regStart": "2026-11-20",
    "poster": "posters/rr41840.webp",
-   "enrichedAt": "2026-11-18",
+   "enrichedAt": "2026-12-10",
    "regEnd": "2026-11-27"
   },
   {
@@ -12419,7 +12419,7 @@
    },
    "startTime": "08:00",
    "poster": "posters/rr41784.webp",
-   "enrichedAt": "2026-11-18"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41994",
@@ -12465,7 +12465,7 @@
    "regStart": "2026-11-20",
    "regEnd": "2026-11-27",
    "poster": "posters/rr41801.webp",
-   "enrichedAt": "2026-11-18"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41887",
@@ -12509,7 +12509,7 @@
    "enrichedBy": "text",
    "regStart": "2026-11-20",
    "poster": "posters/rr41824.webp",
-   "enrichedAt": "2026-11-18",
+   "enrichedAt": "2026-12-10",
    "regEnd": "2026-11-27"
   },
   {
@@ -12875,7 +12875,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41988",
@@ -12949,7 +12949,11 @@
    "phone": "02-2031-1935",
    "site": "http://runable.me",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "poster": "posters/rr42035.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41878",
@@ -13187,8 +13191,13 @@
    "host": "(사)국민성공시대",
    "phone": "02-569-5551",
    "site": "http://new-spring.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-02-28",
+   "poster": "posters/rr42039.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41959",
@@ -13249,7 +13258,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41949",
@@ -13392,7 +13401,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41995",
@@ -13414,7 +13423,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41626",
@@ -13435,7 +13444,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41626.webp",
-   "enrichedAt": "2026-11-18"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr42020",
@@ -13479,7 +13488,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr42007",
@@ -13563,7 +13572,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41875",
@@ -13706,7 +13715,11 @@
    "phone": "010-2402-3604",
    "site": "http://cndu.kr",
    "status": null,
-   "kind": "울트라"
+   "kind": "울트라",
+   "fetchedWith": "http",
+   "poster": "posters/rr42034.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41970",
@@ -13745,8 +13758,14 @@
    "host": "(사)대한생활체육연맹",
    "phone": "02-2636-7775",
    "site": "http://flowerrun.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "closed",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-04-04",
+   "regEnd": "2026-09-11",
+   "poster": "posters/rr42037.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr41930",
@@ -13979,8 +13998,13 @@
    "host": "(사)대한생활체육연맹",
    "phone": "02-2636-7775",
    "site": "http://roserun.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-05-16",
+   "regEnd": "2027-01-03",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-10"
   },
   {
    "id": "rr42011",
