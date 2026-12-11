@@ -12357,7 +12357,7 @@
    "fetchedWith": "browser",
    "enrichedBy": "text",
    "poster": "posters/rr41745.webp",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "57e14159",
@@ -12466,7 +12466,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41887.webp",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41824",
@@ -12875,7 +12875,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41988",
@@ -12930,7 +12930,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr42035",
@@ -13036,7 +13036,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr42015",
@@ -13258,7 +13258,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41949",
@@ -13318,7 +13318,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41981.webp",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr42005",
@@ -13401,7 +13401,8 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11",
+   "poster": "posters/rr42010.webp"
   },
   {
    "id": "rr41995",
@@ -13423,7 +13424,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41626",
@@ -13488,7 +13489,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr42007",
@@ -13552,8 +13553,11 @@
    "site": "http://www.hcmrt.or.kr/ko/index.html",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "browser",
-   "enrichedAt": "2026-11-19"
+   "fetchedWith": "http",
+   "enrichedAt": "2026-12-11",
+   "startTime": "09:00",
+   "poster": "posters/rr41980.webp",
+   "enrichedBy": "text"
   },
   {
    "id": "rr41974",
@@ -13572,7 +13576,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41875",
@@ -13855,7 +13859,7 @@
    "enrichedBy": "text",
    "regEnd": "2026-11-01",
    "poster": "posters/rr41627.webp",
-   "enrichedAt": "2026-11-19"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41946",
@@ -14004,7 +14008,8 @@
    "enrichedBy": "text",
    "regStart": "2027-05-16",
    "regEnd": "2027-01-03",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2026-12-11",
+   "poster": "posters/rr42038.webp"
   },
   {
    "id": "rr42011",
