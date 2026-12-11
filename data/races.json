@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "count": 733,
  "races": [
   {
@@ -12314,26 +12314,6 @@
    "enrichedAt": "2026-11-27"
   },
   {
-   "id": "rr41642",
-   "date": "2026-12-13",
-   "name": "부산금정산성트레일",
-   "dist": [
-    "10K",
-    "18K"
-   ],
-   "sido": "부산",
-   "region": "경상",
-   "place": "금정산성공원",
-   "host": "파브코리아/명품",
-   "phone": "010-3526-9120",
-   "site": "http://www.mtrailrun.kr/",
-   "status": null,
-   "kind": "트레일",
-   "fetchedWith": "http",
-   "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
-  },
-  {
    "id": "rr41914",
    "date": "2026-12-13",
    "name": "제2회 일자산TRAL RUNNING",
@@ -12708,6 +12688,26 @@
    "enrichedAt": "2026-11-28"
   },
   {
+   "id": "rr41642",
+   "date": "2027-01-17",
+   "name": "광주 무등산트레일",
+   "dist": [
+    "20K",
+    "12K"
+   ],
+   "sido": "광주",
+   "region": "전라",
+   "place": "증심사버스종점 표지석앞",
+   "host": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "트레일",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-04"
+  },
+  {
    "id": "rr41957",
    "date": "2027-01-23",
    "name": "2027 북극곰 마라톤",
@@ -12951,8 +12951,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "poster": "posters/rr42035.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42035.webp",
    "enrichedAt": "2026-12-10"
   },
   {
@@ -13194,9 +13194,9 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regStart": "2027-02-28",
    "poster": "posters/rr42039.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-10"
   },
   {
@@ -13717,8 +13717,8 @@
    "status": null,
    "kind": "울트라",
    "fetchedWith": "http",
-   "poster": "posters/rr42034.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42034.webp",
    "enrichedAt": "2026-12-10"
   },
   {
@@ -13761,10 +13761,10 @@
    "status": "closed",
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regStart": "2027-04-04",
    "regEnd": "2026-09-11",
    "poster": "posters/rr42037.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-10"
   },
   {
@@ -13995,15 +13995,15 @@
    "sido": "서울",
    "region": "서울",
    "place": "신정교 하부 영롱이 억새구장",
-   "host": "(사)대한생활체육연맹",
+   "host": "(사)행복한가게",
    "phone": "02-2636-7775",
    "site": "http://roserun.kr/",
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regStart": "2027-05-16",
    "regEnd": "2027-01-03",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-10"
   },
   {
