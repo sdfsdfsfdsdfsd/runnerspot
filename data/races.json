@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "count": 733,
  "races": [
   {
@@ -13401,8 +13401,8 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-07",
-   "enrichedAt": "2026-12-11",
-   "poster": "posters/rr42010.webp"
+   "poster": "posters/rr42010.webp",
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41995",
@@ -13554,10 +13554,10 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-11",
+   "enrichedBy": "text",
    "startTime": "09:00",
    "poster": "posters/rr41980.webp",
-   "enrichedBy": "text"
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr41974",
@@ -14008,8 +14008,8 @@
    "enrichedBy": "text",
    "regStart": "2027-05-16",
    "regEnd": "2027-01-03",
-   "enrichedAt": "2026-12-11",
-   "poster": "posters/rr42038.webp"
+   "poster": "posters/rr42038.webp",
+   "enrichedAt": "2026-12-11"
   },
   {
    "id": "rr42011",
