@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 733,
+ "updated": "2026-12-13",
+ "count": 734,
  "races": [
   {
    "id": "rr41182",
@@ -12195,7 +12195,7 @@
    "host": "연합뉴스,하남시,한국체육대학교",
    "phone": "033-264-1365",
    "site": "http://yhitf.co.kr",
-   "status": "open",
+   "status": "closed",
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
@@ -12601,25 +12601,6 @@
    "enrichedAt": "2026-12-08"
   },
   {
-   "id": "rr41744",
-   "date": "2027-01-09",
-   "name": "2027 서울 불암산트레일",
-   "dist": [
-    "12K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "불암산자연공원관리사무소",
-   "host": "명품/파브코리아",
-   "phone": "010-3526-9120",
-   "site": "http://www.mtrailrun.kr/",
-   "status": null,
-   "kind": "트레일",
-   "fetchedWith": "http",
-   "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
-  },
-  {
    "id": "rr41919",
    "date": "2027-01-10",
    "name": "2027 전마협 새해 동계 마라톤",
@@ -12833,6 +12814,26 @@
    "site": "http://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr41744",
+   "date": "2027-02-14",
+   "name": "2027 대구 붕어빵트레일",
+   "dist": [
+    "10K",
+    "22K"
+   ],
+   "sido": "대구",
+   "region": "경상",
+   "place": "앞산 강당골입구",
+   "host": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "트레일",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-04"
   },
   {
    "id": "rr41989",
@@ -13724,6 +13725,24 @@
    "enrichedBy": "text",
    "poster": "posters/rr42034.webp",
    "enrichedAt": "2026-12-10"
+  },
+  {
+   "id": "rr42041",
+   "date": "2027-04-11",
+   "name": "2027 고래마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "울산",
+   "region": "경상",
+   "place": "울산광역시 태화강 둔치",
+   "host": "울산광역시 남구육상연맹",
+   "phone": "010-4586-6945",
+   "site": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41970",
