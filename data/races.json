@@ -12876,7 +12876,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-12"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41988",
@@ -13157,7 +13157,7 @@
     "10km": 50000
    },
    "poster": "posters/rr41963.webp",
-   "enrichedAt": "2026-11-21"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41901",
@@ -13259,7 +13259,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-12"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41949",
@@ -13425,7 +13425,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-12"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41626",
@@ -13490,7 +13490,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-12"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr42007",
@@ -13577,7 +13577,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-12"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41875",
@@ -13666,7 +13666,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-11-21"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr42040",
@@ -13742,7 +13742,17 @@
    "phone": "010-4586-6945",
    "site": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "price": {
+    "5km": 25000,
+    "10km": 30000,
+    "하프": 35000
+   },
+   "startTime": "08:00",
+   "poster": "posters/rr42041.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41970",
@@ -13804,14 +13814,14 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": "closed",
+   "status": "open",
    "kind": "울트라",
    "fetchedWith": "browser",
    "enrichedBy": "text",
-   "regStart": "2026-10-10",
-   "regEnd": "2026-12-09",
+   "regStart": "2026-03-22",
+   "regEnd": "2027-03-10",
    "poster": "posters/rr41930.webp",
-   "enrichedAt": "2026-11-21"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr42008",
@@ -13975,14 +13985,14 @@
    "host": "(사)한국산악마라톤전남광주연맹",
    "phone": "010-3631-1413",
    "site": "http://koreatrail.net",
-   "status": "closed",
+   "status": "open",
    "kind": "울트라",
    "fetchedWith": "browser",
    "enrichedBy": "text",
-   "regStart": "2026-10-10",
-   "regEnd": "2026-12-09",
+   "regStart": "2026-03-22",
+   "regEnd": "2027-03-10",
    "poster": "posters/rr41964.webp",
-   "enrichedAt": "2026-11-21"
+   "enrichedAt": "2026-12-13"
   },
   {
    "id": "rr41992",
