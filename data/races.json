@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "count": 734,
  "races": [
   {
@@ -13744,6 +13744,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "price": {
     "5km": 25000,
     "10km": 30000,
@@ -13751,7 +13752,6 @@
    },
    "startTime": "08:00",
    "poster": "posters/rr42041.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-13"
   },
   {
