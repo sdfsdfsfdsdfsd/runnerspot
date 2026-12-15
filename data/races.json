@@ -12477,7 +12477,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41806",
@@ -12525,7 +12525,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41940",
@@ -12545,7 +12545,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr42027",
@@ -12653,7 +12653,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41957",
@@ -12800,7 +12800,7 @@
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-04"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41989",
@@ -12843,7 +12843,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-14"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41988",
@@ -13226,7 +13226,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-14"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41949",
@@ -13392,7 +13392,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-14"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr42046",
@@ -13410,7 +13410,10 @@
    "phone": "00-1644-4219",
    "site": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41626",
@@ -13475,7 +13478,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-14"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr42007",
@@ -13562,7 +13565,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-14"
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41875",
@@ -13931,7 +13934,9 @@
    "phone": "052-220-0613",
    "site": "http://run.ksilbo.co.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr42048",
@@ -13948,7 +13953,10 @@
    "phone": "010-7353-8966",
    "site": "http://dhultra.kr",
    "status": null,
-   "kind": "울트라"
+   "kind": "울트라",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41907",
@@ -13984,7 +13992,11 @@
    "phone": "010-4985-5878",
    "site": "http://sunmoonrun2027.imweb.me/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42044.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41967",
@@ -14021,7 +14033,11 @@
    "phone": "052-295-7779",
    "site": "http://www.ulsanrunfesta.com",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42047.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr41964",
@@ -14156,7 +14172,10 @@
    "phone": "010-6710-2023",
    "site": "http://www.bsama.co.kr/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-16"
   },
   {
    "id": "rr42024",
