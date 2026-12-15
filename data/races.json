@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "count": 734,
+ "updated": "2026-12-16",
+ "count": 737,
  "races": [
   {
    "id": "rr41182",
@@ -7690,39 +7690,6 @@
    "enrichedAt": "2026-10-05"
   },
   {
-   "id": "e66c6eb0",
-   "date": "2026-10-15",
-   "name": "제1회 그림책협회 러닝 데이",
-   "dist": [
-    "3K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "망원한강공원 야외무대",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "tbd",
-   "kind": "로드"
-  },
-  {
-   "id": "1ddc98dd",
-   "date": "2026-10-15",
-   "name": "프랑스-한국 수교 140주년 기념 달리기 대회",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "마포구 유니세프 광장",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "5cbfcd02",
    "date": "2026-10-17",
    "name": "2026 River Run '세종'",
@@ -13428,6 +13395,24 @@
    "enrichedAt": "2026-12-14"
   },
   {
+   "id": "rr42046",
+   "date": "2027-03-20",
+   "name": "제17회 여의도 벚꽃 마라톤대회",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "신정교하부육상트랙구장",
+   "host": "(사)대한생활체육마라톤협회",
+   "phone": "00-1644-4219",
+   "site": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41626",
    "date": "2027-03-21",
    "name": "2027 서울마라톤",
@@ -13609,7 +13594,7 @@
    "sido": "서울",
    "region": "서울",
    "place": "한강공원 여의도 너른들판",
-   "host": "(주)비즈한국, 런앤런",
+   "host": "(주)비즈한국",
    "phone": "070-7706-1011",
    "site": "http://www.burningrun.co.kr",
    "status": "soon",
@@ -13932,6 +13917,40 @@
    "kind": "로드"
   },
   {
+   "id": "rr42043",
+   "date": "2027-04-25",
+   "name": "제25회 울산커플마라톤",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "울산",
+   "region": "경상",
+   "place": "울산대공원 남문광장",
+   "host": "경상일보",
+   "phone": "052-220-0613",
+   "site": "http://run.ksilbo.co.kr",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr42048",
+   "date": "2027-05-08",
+   "name": "제20회 대전한밭 울트라마라톤",
+   "dist": [
+    "100K",
+    "50K"
+   ],
+   "sido": "대전",
+   "region": "충청",
+   "place": "대전광역시 서구 둔산대로117",
+   "host": "대한울트라마라톤 대전지맹",
+   "phone": "010-7353-8966",
+   "site": "http://dhultra.kr",
+   "status": null,
+   "kind": "울트라"
+  },
+  {
    "id": "rr41907",
    "date": "2027-05-09",
    "name": "소아암환우돕기 제24회 서울시민마라톤",
@@ -13951,6 +13970,23 @@
    "kind": "로드"
   },
   {
+   "id": "rr42044",
+   "date": "2027-05-16",
+   "name": "2027 선문대 희망나눔 마라톤",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "선문대학교",
+   "host": "주식회사 오소컴퍼니",
+   "phone": "010-4985-5878",
+   "site": "http://sunmoonrun2027.imweb.me/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41967",
    "date": "2027-05-16",
    "name": "소아암환우돕기 제24회 서울시민마라톤",
@@ -13966,6 +14002,24 @@
    "host": "(사)소아암환우돕기 마라조직위",
    "phone": "02-2647-4488",
    "site": "http://soaam.runningdr.co.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr42047",
+   "date": "2027-05-16",
+   "name": "울산 런 페스타 (U-RUN)",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "울산",
+   "region": "경상",
+   "place": "울산 문수 국제양궁장",
+   "host": "울산문화방송(주)",
+   "phone": "052-295-7779",
+   "site": "http://www.ulsanrunfesta.com",
    "status": null,
    "kind": "로드"
   },
