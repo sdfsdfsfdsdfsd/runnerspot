@@ -13980,13 +13980,13 @@
   {
    "id": "rr42044",
    "date": "2027-05-16",
-   "name": "2027 선문대 희망나눔 마라톤",
+   "name": "2027 아산 이봉주 희망나눔 마라톤",
    "dist": [
     "10K",
     "5K"
    ],
-   "sido": "기타",
-   "region": "기타",
+   "sido": "충남",
+   "region": "충청",
    "place": "선문대학교",
    "host": "주식회사 오소컴퍼니",
    "phone": "010-4985-5878",
@@ -13994,8 +13994,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42044.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42044.webp",
    "enrichedAt": "2026-12-16"
   },
   {
@@ -14035,8 +14035,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42047.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42047.webp",
    "enrichedAt": "2026-12-16"
   },
   {
