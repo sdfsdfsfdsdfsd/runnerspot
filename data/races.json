@@ -12523,7 +12523,7 @@
    "site": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-16"
   },
@@ -12543,7 +12543,7 @@
    "site": "http://r.dgrunner.co.kr",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-16"
   },
@@ -13411,7 +13411,7 @@
    "site": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-16"
   },
@@ -14173,7 +14173,7 @@
    "site": "http://www.bsama.co.kr/",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-16"
   },
