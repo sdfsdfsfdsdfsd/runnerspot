@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 737,
+ "updated": "2026-12-17",
+ "count": 738,
  "races": [
   {
    "id": "rr41182",
@@ -7690,22 +7690,6 @@
    "enrichedAt": "2026-10-05"
   },
   {
-   "id": "5cbfcd02",
-   "date": "2026-10-17",
-   "name": "2026 River Run '세종'",
-   "dist": [
-    "5K"
-   ],
-   "sido": "세종",
-   "region": "충청",
-   "place": "세종보 홍보관 일원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "tbd",
-   "kind": "로드"
-  },
-  {
    "id": "rr41706",
    "date": "2026-10-17",
    "name": "2026 U+ 119 메모리얼런",
@@ -7814,23 +7798,6 @@
    "startTime": "07:00",
    "poster": "posters/rr41646.webp",
    "enrichedAt": "2026-10-05"
-  },
-  {
-   "id": "211911ac",
-   "date": "2026-10-17",
-   "name": "2026 마인드런",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "여의도 공원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
   },
   {
    "id": "rr41857",
@@ -13789,6 +13756,24 @@
    "enrichedAt": "2026-12-10"
   },
   {
+   "id": "rr42050",
+   "date": "2027-04-17",
+   "name": "2027 무안 해안 노을길 걷기 및 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "전남",
+   "region": "전라",
+   "place": "무안 낙지공원",
+   "host": "전국마라톤협회",
+   "phone": "042-638-1080",
+   "site": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41930",
    "date": "2027-04-17",
    "name": "제6회 산악울트라 UTMB,ITRA",
@@ -13823,7 +13808,7 @@
    "sido": "경기",
    "region": "경기·인천",
    "place": "세리박 위드 용인",
-   "host": "한국장애인문화협회 등",
+   "host": "2027나눔레이스 조직위원회",
    "phone": "070-7722-1290",
    "site": "http://nanumrun.or.kr/main.php",
    "status": null,
@@ -13832,6 +13817,24 @@
    "enrichedBy": "text",
    "poster": "posters/rr42008.webp",
    "enrichedAt": "2026-12-01"
+  },
+  {
+   "id": "rr42049",
+   "date": "2027-04-18",
+   "name": "2027 송도이봉주 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "인천",
+   "region": "경기·인천",
+   "place": "인천대학교 송도캠퍼스",
+   "host": "인천광역시육상연맹",
+   "phone": "00-1866-1718",
+   "site": "http://runsongdo.co.kr",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42021",
@@ -13937,6 +13940,22 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedAt": "2026-12-16"
+  },
+  {
+   "id": "rr42028",
+   "date": "2027-05-02",
+   "name": "제5회 덕유산 육십령 구천동종주",
+   "dist": [
+    "33K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "육십령휴게소",
+   "host": "(사)한국산악마라톤연맹",
+   "phone": "02-424-2195",
+   "site": "http://koreatrail.net",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42048",
