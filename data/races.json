@@ -12810,7 +12810,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-16"
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr41988",
@@ -13193,7 +13193,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-16"
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr41949",
@@ -13359,7 +13359,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-16"
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr42046",
@@ -13445,7 +13445,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-16"
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr42007",
@@ -13532,7 +13532,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-16"
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr41875",
@@ -13834,7 +13834,9 @@
    "phone": "00-1866-1718",
    "site": "http://runsongdo.co.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr42021",
@@ -13954,8 +13956,14 @@
    "host": "(사)한국산악마라톤연맹",
    "phone": "02-424-2195",
    "site": "http://koreatrail.net",
-   "status": null,
-   "kind": "로드"
+   "status": "open",
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "regStart": "2026-03-22",
+   "regEnd": "2027-03-10",
+   "poster": "posters/rr42028.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-17"
   },
   {
    "id": "rr42048",
