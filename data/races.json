@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "count": 738,
+ "updated": "2026-12-18",
+ "count": 739,
  "races": [
   {
    "id": "rr41182",
@@ -7973,23 +7973,6 @@
    "enrichedAt": "2026-10-06"
   },
   {
-   "id": "bf90f57f",
-   "date": "2026-10-18",
-   "name": "2026 Style Run",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "롯데월드타워 월드파크",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "rr41303",
    "date": "2026-10-18",
    "name": "2026 아시아 오픈 마라톤",
@@ -8012,23 +7995,6 @@
    "startTime": "07:00",
    "poster": "posters/rr41303.webp",
    "enrichedAt": "2026-10-06"
-  },
-  {
-   "id": "c8bd19f0",
-   "date": "2026-10-18",
-   "name": "2026 영동 FUN & RUN",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "충북",
-   "region": "충청",
-   "place": "레인보우힐링관광지 및 산익리 일원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
   },
   {
    "id": "rr41823",
@@ -13112,6 +13078,24 @@
    "kind": "로드"
   },
   {
+   "id": "rr42051",
+   "date": "2027-03-01",
+   "name": "서대문독립민주마라톤",
+   "dist": [
+    "10K",
+    "5K",
+    "3.1K 걷기"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "서대문형무소공원",
+   "host": "서대문독립민주마라톤집행위",
+   "phone": "02-303-9130",
+   "site": "http://sdmrun.com",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr42039",
    "date": "2027-03-06",
    "name": "2027 안양천 새봄맞이 마라톤",
@@ -13232,6 +13216,25 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedAt": "2026-11-26"
+  },
+  {
+   "id": "rr42052",
+   "date": "2027-03-13",
+   "name": "제5회 코리아 오픈 레이스",
+   "dist": [
+    "Half",
+    "10K",
+    "5K",
+    "마니아"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "서울 뚝섬한강공원 수변광장",
+   "host": "컬처런",
+   "phone": "02-3210-1666",
+   "site": "http://www.koreaopenrace.com",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41981",
@@ -13462,7 +13465,7 @@
    "place": "태화강 국가정원 야외공연장",
    "host": "(주)울산매일신문사",
    "phone": "052-271-8701",
-   "site": "http://www.ulsanmaeilmara.com",
+   "site": "http://marathon.iusm.co.kr",
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
@@ -13708,6 +13711,24 @@
    "startTime": "08:00",
    "poster": "posters/rr42041.webp",
    "enrichedAt": "2026-12-13"
+  },
+  {
+   "id": "rr42053",
+   "date": "2027-04-11",
+   "name": "2027 부안해변마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "부안군 변산해수욕장",
+   "host": "부안군육상연맹",
+   "phone": "010-0625-9898",
+   "site": "http://buan.myrunup.kr",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41970",
@@ -13959,10 +13980,10 @@
    "status": "open",
    "kind": "로드",
    "fetchedWith": "browser",
+   "enrichedBy": "text",
    "regStart": "2026-03-22",
    "regEnd": "2027-03-10",
    "poster": "posters/rr42028.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-17"
   },
   {
