@@ -12656,7 +12656,7 @@
    "enrichedBy": "text",
    "startTime": "08:30",
    "poster": "posters/rr41987.webp",
-   "enrichedAt": "2026-11-26"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41993",
@@ -12674,12 +12674,18 @@
    "host": "국대레포츠, 도어투아웃",
    "phone": "010-8389-2074",
    "site": "http://daegwallyeongrun.com/ko",
-   "status": null,
+   "status": "open",
    "kind": "트레일",
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41993.webp",
-   "enrichedAt": "2026-11-26"
+   "enrichedAt": "2026-12-18",
+   "price": {
+    "5km": 50000
+   },
+   "regStart": "2026-11-23",
+   "regEnd": "2027-01-08",
+   "startTime": "10:00"
   },
   {
    "id": "rr41985",
@@ -12776,7 +12782,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41988",
@@ -12894,7 +12900,7 @@
    "fetchedWith": "browser",
    "enrichedBy": "text",
    "poster": "posters/rr41991.webp",
-   "enrichedAt": "2026-11-26"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41631",
@@ -13092,8 +13098,14 @@
    "host": "서대문독립민주마라톤집행위",
    "phone": "02-303-9130",
    "site": "http://sdmrun.com",
-   "status": null,
-   "kind": "로드"
+   "status": "open",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2026-12-14",
+   "regEnd": "2027-01-28",
+   "poster": "posters/rr42051.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr42039",
@@ -13177,7 +13189,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41949",
@@ -13215,7 +13227,10 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-11-26"
+   "enrichedAt": "2026-12-18",
+   "startTime": "09:30",
+   "poster": "posters/rr41990.webp",
+   "enrichedBy": "text"
   },
   {
    "id": "rr42052",
@@ -13234,7 +13249,11 @@
    "phone": "02-3210-1666",
    "site": "http://www.koreaopenrace.com",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "startTime": "09:00",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41981",
@@ -13362,7 +13381,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr42046",
@@ -13448,7 +13467,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr42007",
@@ -13535,7 +13554,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41875",
@@ -13727,8 +13746,19 @@
    "host": "부안군육상연맹",
    "phone": "010-0625-9898",
    "site": "http://buan.myrunup.kr",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "price": {
+    "하프": 45000,
+    "10km": 40000,
+    "5km": 35000
+   },
+   "regStart": "2026-12-30",
+   "regEnd": "2027-01-31",
+   "poster": "posters/rr42053.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr41970",
@@ -13857,7 +13887,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-17"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr42021",
@@ -14132,7 +14162,7 @@
    "enrichedBy": "text",
    "startTime": "17:00",
    "poster": "posters/rr41992.webp",
-   "enrichedAt": "2026-11-26"
+   "enrichedAt": "2026-12-18"
   },
   {
    "id": "rr42038",
