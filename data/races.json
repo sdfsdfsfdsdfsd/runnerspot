@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "count": 738,
+ "updated": "2026-12-20",
+ "count": 739,
  "races": [
   {
    "id": "rr41182",
@@ -13936,6 +13936,25 @@
    "enrichedBy": "text",
    "poster": "posters/rr41946.webp",
    "enrichedAt": "2026-12-19"
+  },
+  {
+   "id": "rr42055",
+   "date": "2027-04-24",
+   "name": "2027 서천마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K",
+    "3K가족런"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "서천종합운동장",
+   "host": "서천군체육회. 서천육상연맹",
+   "phone": "02-2647-4488",
+   "site": "http://scrun.co.kr/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41971",
