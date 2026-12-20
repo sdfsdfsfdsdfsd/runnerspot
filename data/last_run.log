@@ -1,15 +1,11 @@
-2026-12-19 10:02 실행
+2026-12-20 09:24 실행
 roadrun 2026: 응답 891,884바이트, 표 행 1264개
 roadrun 2026: 611개
-roadrun 2027: 응답 155,098바이트, 표 행 222개
-roadrun 2027: 90개
+roadrun 2027: 응답 156,518바이트, 표 행 224개
+roadrun 2027: 91개
    중간 저장 완료: 대회 목록 업데이트
 ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 진행
-상세 정리 대상 35개 중 35개 진행
- - 2026-12-19 2026금산 송년 무료 초청 마라톤 축제
-   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
-   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
-   실패: RuntimeError('페이지를 읽지 못함')
+상세 정리 대상 33개 중 33개 진행
  - 2027-01-10 2027 전마협 새해 동계 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -66,6 +62,10 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
    브라우저로도 실패: Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at http://https//mara1080.com/event/8f263431-f721-425d-
    실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-04-24 2027 서천마라톤
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://scrun.co.kr
+   실패: RuntimeError('페이지를 읽지 못함')
  - 2027-04-25 2027 통일기원포항마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.phrun.c
@@ -88,10 +88,12 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
    브라우저로도 실패: Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hgru/\nCall log:\n  - navigating to "http://h
    실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-01-10 제21회 여수해양마라톤
+   일반 접속 실패: <HTTPError 404: 'Not Found'> → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://ysmarathon.
+   실패: RuntimeError('페이지를 읽지 못함')
  - 2027-01-17 광주 무등산트레일
    → 찾은 정보 없음
- - 2027-01-23 2027 북극곰 마라톤
-   → price, regStart, poster
  - 2027-02-14 2027 대구 붕어빵트레일
    → 찾은 정보 없음
  - 2027-02-20 2027 낭만러너마라톤
@@ -104,8 +106,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://daegumarath
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-03-07 2027 부천국제10km로드레이스
-   → poster
  - 2027-03-07 제15회 안중근 평화 마라톤
    → regStart
  - 2027-03-13 제5회 코리아 오픈 레이스
@@ -117,7 +117,5 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
  - 2027-03-28 제34회 315마라톤
    브라우저로도 실패: TimeoutError('Page.inner_text: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("body")
  - 2027-04-18 2027 송도이봉주 마라톤
- - 2027-04-24 2027 강릉 옥계헌화로11k RUN
-   → poster
 KAKAO_REST_KEY 없음 → 좌표 변환 건너뜀
-저장 완료: 738개 대회
+저장 완료: 739개 대회
