@@ -1,11 +1,11 @@
-2026-12-20 09:24 실행
+2026-12-21 09:59 실행
 roadrun 2026: 응답 891,884바이트, 표 행 1264개
 roadrun 2026: 611개
-roadrun 2027: 응답 156,518바이트, 표 행 224개
+roadrun 2027: 응답 156,320바이트, 표 행 224개
 roadrun 2027: 91개
    중간 저장 완료: 대회 목록 업데이트
 ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 진행
-상세 정리 대상 33개 중 33개 진행
+상세 정리 대상 34개 중 34개 진행
  - 2027-01-10 2027 전마협 새해 동계 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -83,19 +83,28 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://amarunsb.co
    실패: RuntimeError('페이지를 읽지 못함')
  - 2026-12-27 경주 통포트레일
-   → 찾은 정보 없음
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
+   실패: RuntimeError('페이지를 읽지 못함')
  - 2026-12-28 대회취소
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
    브라우저로도 실패: Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hgru/\nCall log:\n  - navigating to "http://h
    실패: RuntimeError('페이지를 읽지 못함')
  - 2027-01-10 제21회 여수해양마라톤
    일반 접속 실패: <HTTPError 404: 'Not Found'> → 브라우저로 다시
-   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://ysmarathon.
-   실패: RuntimeError('페이지를 읽지 못함')
+   → price, startTime, poster
  - 2027-01-17 광주 무등산트레일
-   → 찾은 정보 없음
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
+   실패: RuntimeError('페이지를 읽지 못함')
  - 2027-02-14 2027 대구 붕어빵트레일
-   → 찾은 정보 없음
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
+   실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-02-14 2027 초코런
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.chocoru
+   실패: RuntimeError('페이지를 읽지 못함')
  - 2027-02-20 2027 낭만러너마라톤
    → regStart
  - 2027-02-27 희망드림 제24회 동계 국제마라톤대회
