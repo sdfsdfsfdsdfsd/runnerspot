@@ -1,11 +1,11 @@
-2026-12-21 09:59 실행
+2026-12-22 12:16 실행
 roadrun 2026: 응답 891,884바이트, 표 행 1264개
 roadrun 2026: 611개
-roadrun 2027: 응답 156,320바이트, 표 행 224개
+roadrun 2027: 응답 156,497바이트, 표 행 224개
 roadrun 2027: 91개
    중간 저장 완료: 대회 목록 업데이트
 ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 진행
-상세 정리 대상 34개 중 34개 진행
+상세 정리 대상 36개 중 36개 진행
  - 2027-01-10 2027 전마협 새해 동계 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -90,13 +90,12 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
    브라우저로도 실패: Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hgru/\nCall log:\n  - navigating to "http://h
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-01-10 제21회 여수해양마라톤
-   일반 접속 실패: <HTTPError 404: 'Not Found'> → 브라우저로 다시
-   → price, startTime, poster
  - 2027-01-17 광주 무등산트레일
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
    실패: RuntimeError('페이지를 읽지 못함')
+ - 2027-01-24 스노우 트레일 런 태백 2027
+   → poster
  - 2027-02-14 2027 대구 붕어빵트레일
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.mtrailr
@@ -119,12 +118,17 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    → regStart
  - 2027-03-13 제5회 코리아 오픈 레이스
    → startTime
+ - 2027-03-14 제15회 산불예방 남산 우정마라톤
+   → regStart, poster
  - 2027-03-20 2027 제11회 포항철강마라톤
    → startTime
  - 2027-03-27 제12회 김대중 평화 마라톤
    → regStart
  - 2027-03-28 제34회 315마라톤
    브라우저로도 실패: TimeoutError('Page.inner_text: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("body")
+ - 2027-04-03 장수트레일레이스 Spring 노스페이스
+   → startTime, poster
  - 2027-04-18 2027 송도이봉주 마라톤
+   → price, regStart, poster
 KAKAO_REST_KEY 없음 → 좌표 변환 건너뜀
 저장 완료: 739개 대회
