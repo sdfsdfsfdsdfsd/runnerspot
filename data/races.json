@@ -12389,9 +12389,9 @@
    "site": "http://www.mtrailrun.kr/",
    "status": null,
    "kind": "트레일",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-20"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41806",
@@ -12565,9 +12565,9 @@
    "site": "http://www.mtrailrun.kr/",
    "status": null,
    "kind": "트레일",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-20"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41957",
@@ -12719,9 +12719,9 @@
    "site": "http://www.mtrailrun.kr/",
    "status": null,
    "kind": "트레일",
-   "fetchedWith": "http",
+   "fetchedWith": "browser",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-20"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41989",
@@ -12741,7 +12741,7 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-29"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41960",
@@ -12764,7 +12764,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41988",
@@ -12967,9 +12967,9 @@
    "site": "http://daegumarathon.daegu.go.kr",
    "status": null,
    "kind": "로드",
-   "fetchedWith": "browser",
+   "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-11-25"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41976",
@@ -13171,7 +13171,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41949",
@@ -13235,7 +13235,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41981",
@@ -13278,7 +13278,7 @@
    "enrichedBy": "text",
    "regEnd": "2027-01-14",
    "poster": "posters/rr42005.webp",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42002",
@@ -13364,7 +13364,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42046",
@@ -13450,7 +13450,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42007",
@@ -13468,12 +13468,18 @@
    "host": "(주)울산매일신문사",
    "phone": "052-271-8701",
    "site": "http://marathon.iusm.co.kr",
-   "status": null,
+   "status": "soon",
    "kind": "로드",
-   "fetchedWith": "browser",
+   "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr42007.webp",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-23",
+   "price": {
+    "10km": 40000,
+    "5km": 20000
+   },
+   "regStart": "2027-01-11",
+   "regEnd": "2027-02-04"
   },
   {
    "id": "rr42014",
@@ -13537,7 +13543,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-22"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41875",
@@ -13850,7 +13856,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr42008.webp",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42049",
@@ -14224,7 +14230,7 @@
    "regStart": "2027-05-16",
    "startTime": "08:00",
    "poster": "posters/rr42011.webp",
-   "enrichedAt": "2026-12-01"
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr41968",
