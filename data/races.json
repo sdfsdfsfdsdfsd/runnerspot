@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "count": 739,
  "races": [
   {
@@ -13810,7 +13810,7 @@
   {
    "id": "rr41930",
    "date": "2027-04-17",
-   "name": "제6회 산악울트라 UTMB,ITRA",
+   "name": "제6회 산악울트라 UTMB,ITRA트래킹",
    "dist": [
     "90K",
     "38K"
@@ -13870,7 +13870,7 @@
    "status": "open",
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-22",
+   "enrichedBy": "text",
    "price": {
     "하프": 50000,
     "10km": 50000,
@@ -13879,7 +13879,7 @@
    "regStart": "2026-12-22",
    "regEnd": "2027-03-05",
    "poster": "posters/rr42049.webp",
-   "enrichedBy": "text"
+   "enrichedAt": "2026-12-22"
   },
   {
    "id": "rr42021",
@@ -14131,7 +14131,7 @@
   {
    "id": "rr41964",
    "date": "2027-05-16",
-   "name": "제39회지리산UTMB INDEX/ITRA국제",
+   "name": "제39회UTMB INDEX/ITRA지리산트레킹",
    "dist": [
     "48K",
     "40K",
@@ -14323,7 +14323,7 @@
   {
    "id": "rr42003",
    "date": "2027-08-15",
-   "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+   "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
    "dist": [
     "48K",
     "40K",
