@@ -12550,7 +12550,9 @@
    "phone": "031-821-9902",
    "site": "http://winterrun.co.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41957",
@@ -12747,7 +12749,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41988",
@@ -12952,7 +12954,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41976",
@@ -13064,7 +13066,12 @@
    "phone": "00-1600-3962",
    "site": "http://31day.co.kr/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "startTime": "07:00",
+   "poster": "posters/rr42066.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42051",
@@ -13129,7 +13136,11 @@
    "phone": "042-710-2058",
    "site": "http://www.gimhae-buchu.kr/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42059.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41959",
@@ -13190,7 +13201,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41949",
@@ -13254,7 +13265,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41981",
@@ -13383,7 +13394,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42046",
@@ -13469,7 +13480,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42007",
@@ -13562,7 +13573,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-23"
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41875",
@@ -13596,8 +13607,17 @@
    "host": "영암군,영암군체육회",
    "phone": "00-1600-4525",
    "site": "http://yeongamrun.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "price": {
+    "5km": 30000,
+    "10km": 50000
+   },
+   "regStart": "2026-12-28",
+   "regEnd": "2027-02-19",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42013",
@@ -13703,7 +13723,15 @@
    "phone": "055-213-2674",
    "site": "http://run.cwnu.ac.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "price": {
+    "5km": 30000,
+    "10km": 40000
+   },
+   "poster": "posters/rr42062.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42058",
@@ -13720,7 +13748,11 @@
    "phone": "070-8843-0302",
    "site": "http://www.snrun.co.kr",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "poster": "posters/rr42058.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42040",
@@ -14034,8 +14066,14 @@
    "host": "가톨릭마라톤동호회",
    "phone": "010-2929-3955",
    "site": "http://cprun222k.com",
-   "status": null,
-   "kind": "울트라"
+   "status": "closed",
+   "kind": "울트라",
+   "fetchedWith": "http",
+   "regStart": "2026-01-10",
+   "regEnd": "2026-03-31",
+   "poster": "posters/rr42054.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41946",
