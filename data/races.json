@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "count": 739,
+ "updated": "2026-12-24",
+ "count": 746,
  "races": [
   {
    "id": "rr41182",
@@ -3104,6 +3104,23 @@
    "site": "http://brrun.co.kr/",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr42063",
+   "date": "2026-05-09",
+   "name": "2027 무의도구석구석 국제트레일런",
+   "dist": [
+    "트레일런 12K",
+    "트레일런 25K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "하나개해수욕장",
+   "host": "서울신문, 영종구철인3종협 외",
+   "phone": "070-7719-5788",
+   "site": "http://cafe.naver.com/matrailrun",
+   "status": null,
+   "kind": "트레일"
   },
   {
    "id": "rr41234",
@@ -8147,23 +8164,6 @@
    "enrichedAt": "2026-10-06"
   },
   {
-   "id": "7146400e",
-   "date": "2026-10-24",
-   "name": "2026 SBS 런앤뮤직 페스티벌 in 안동",
-   "dist": [
-    "Half",
-    "10K"
-   ],
-   "sido": "경북",
-   "region": "경상",
-   "place": "안동시민운동장과 안동댐 일원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "rr41688",
    "date": "2026-10-24",
    "name": "2026 경기옛길 함께RUN",
@@ -8294,23 +8294,6 @@
    "enrichedAt": "2026-10-05"
   },
   {
-   "id": "6ad4a240",
-   "date": "2026-10-24",
-   "name": "2026 익산국화축제와 함께하는 기부런 대회",
-   "dist": [
-    "10K",
-    "6.4K"
-   ],
-   "sido": "전북",
-   "region": "전라",
-   "place": "익산시 종합운동장",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "rr41637",
    "date": "2026-10-24",
    "name": "2026 제3회 감성런",
@@ -8417,23 +8400,6 @@
    "enrichedAt": "2026-10-05"
   },
   {
-   "id": "4545caed",
-   "date": "2026-10-24",
-   "name": "디즈니런 2026 인천",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "인천",
-   "region": "경기·인천",
-   "place": "상상플랫폼",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "rr41858",
    "date": "2026-10-24",
    "name": "불닭 버닝 트레일런",
@@ -8457,22 +8423,6 @@
    "startTime": "11:00",
    "poster": "posters/rr41858.webp",
    "enrichedAt": "2026-10-06"
-  },
-  {
-   "id": "8da3bf48",
-   "date": "2026-10-24",
-   "name": "프리덤 워크 & 런 2026",
-   "dist": [
-    "6K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "반포한강공원 세빛섬 주변",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "open",
-   "kind": "로드"
   },
   {
    "id": "rr41661",
@@ -12550,6 +12500,23 @@
    "enrichedAt": "2026-12-21"
   },
   {
+   "id": "rr42067",
+   "date": "2027-01-16",
+   "name": "2027 전마협 새해맞이 무료초청10k 런",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "충남",
+   "region": "충청",
+   "place": "금산세계인삼엑스포광장",
+   "host": "전국마라톤협회",
+   "phone": "042-",
+   "site": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41642",
    "date": "2027-01-17",
    "name": "광주 무등산트레일",
@@ -12568,6 +12535,22 @@
    "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-23"
+  },
+  {
+   "id": "rr42064",
+   "date": "2027-01-23",
+   "name": "2027 똥바람 알통구보대회",
+   "dist": [
+    "6.32K"
+   ],
+   "sido": "강원",
+   "region": "강원",
+   "place": "철원군 승일공원 일원",
+   "host": "(재)철원문화재단",
+   "phone": "031-821-9902",
+   "site": "http://winterrun.co.kr",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41957",
@@ -13066,6 +13049,24 @@
    "kind": "로드"
   },
   {
+   "id": "rr42066",
+   "date": "2027-03-01",
+   "name": "3·1절 108주년 기념 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "인천",
+   "region": "경기·인천",
+   "place": "국립인천대학교 송도캠퍼스 동문",
+   "host": "기호일보, 로드스포츠",
+   "phone": "00-1600-3962",
+   "site": "http://31day.co.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr42051",
    "date": "2027-03-01",
    "name": "서대문독립민주마라톤",
@@ -13111,6 +13112,24 @@
    "regStart": "2027-02-28",
    "poster": "posters/rr42039.webp",
    "enrichedAt": "2026-12-10"
+  },
+  {
+   "id": "rr42059",
+   "date": "2027-03-06",
+   "name": "김해 부추 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "경남",
+   "region": "경상",
+   "place": "김해대동생태체육공원 축구장",
+   "host": "김해대동면체육회, 전국러닝협회",
+   "phone": "042-710-2058",
+   "site": "http://www.gimhae-buchu.kr/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41959",
@@ -13472,14 +13491,14 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "poster": "posters/rr42007.webp",
-   "enrichedAt": "2026-12-23",
    "price": {
     "10km": 40000,
     "5km": 20000
    },
    "regStart": "2027-01-11",
-   "regEnd": "2027-02-04"
+   "regEnd": "2027-02-04",
+   "poster": "posters/rr42007.webp",
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42014",
@@ -13564,6 +13583,23 @@
    "kind": "로드"
   },
   {
+   "id": "rr42060",
+   "date": "2027-04-03",
+   "name": "2027 제2회 영암벚꽃전국마라톤대회",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "왕인박사유적지 일원",
+   "host": "영암군,영암군체육회",
+   "phone": "00-1600-4525",
+   "site": "http://yeongamrun.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr42013",
    "date": "2027-04-03",
    "name": "버닝런 2027",
@@ -13614,6 +13650,24 @@
    "enrichedAt": "2026-12-22"
   },
   {
+   "id": "rr42065",
+   "date": "2027-04-04",
+   "name": "2027 서울봄꽃레이스",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "신정교하부육상트랙구장",
+   "host": "(사)대한생활체육마라톤협회",
+   "phone": "00-1644-4219",
+   "site": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41984",
    "date": "2027-04-04",
    "name": "2027 영주소백산마라톤",
@@ -13633,6 +13687,40 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedAt": "2026-12-13"
+  },
+  {
+   "id": "rr42062",
+   "date": "2027-04-04",
+   "name": "국립창원대&MBC경남 제3회 벚꽃마라톤",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "경남",
+   "region": "경상",
+   "place": "국립창원대학교 일원",
+   "host": "국립창원대학교, MBC경남",
+   "phone": "055-213-2674",
+   "site": "http://run.cwnu.ac.kr",
+   "status": null,
+   "kind": "로드"
+  },
+  {
+   "id": "rr42058",
+   "date": "2027-04-10",
+   "name": "2027 성남 런 페스티벌(예정)",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "탄천종합운동장",
+   "host": "성남런페스티벌조직위",
+   "phone": "070-8843-0302",
+   "site": "http://www.snrun.co.kr",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42040",
@@ -13931,6 +14019,23 @@
    "regEnd": "2026-11-01",
    "poster": "posters/rr41627.webp",
    "enrichedAt": "2026-12-11"
+  },
+  {
+   "id": "rr42054",
+   "date": "2027-04-23",
+   "name": "제18회 성지순례222 울트라마라톤",
+   "dist": [
+    "222K",
+    "103K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "명동대성당 가톨릭회관",
+   "host": "가톨릭마라톤동호회",
+   "phone": "010-2929-3955",
+   "site": "http://cprun222k.com",
+   "status": null,
+   "kind": "울트라"
   },
   {
    "id": "rr41946",
@@ -14271,6 +14376,23 @@
    "fetchedWith": "browser",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-16"
+  },
+  {
+   "id": "rr42061",
+   "date": "2027-06-12",
+   "name": "2027 제24회 빛고을울트라마라톤",
+   "dist": [
+    "100K",
+    "50K"
+   ],
+   "sido": "광주",
+   "region": "전라",
+   "place": "전남광주통합특별시청 야외광장",
+   "host": "빛고을울트라조직위원회",
+   "phone": "010-6804-6006",
+   "site": "http://gj100k.org",
+   "status": null,
+   "kind": "울트라"
   },
   {
    "id": "rr42024",
