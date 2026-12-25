@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "count": 746,
+ "updated": "2026-12-25",
+ "count": 742,
  "races": [
   {
    "id": "rr41182",
@@ -8450,23 +8450,6 @@
    "enrichedAt": "2026-10-06"
   },
   {
-   "id": "b28685f8",
-   "date": "2026-10-25",
-   "name": "2026 군산시장배 단축마라톤대회",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "전북",
-   "region": "전라",
-   "place": "군산시 새만금방조제 해넘이휴게소",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "open",
-   "kind": "로드"
-  },
-  {
    "id": "rr41718",
    "date": "2026-10-25",
    "name": "2026 부산바다마라톤",
@@ -8485,24 +8468,6 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedAt": "2026-10-06"
-  },
-  {
-   "id": "e4ae9f86",
-   "date": "2026-10-25",
-   "name": "2026 참나무달리기",
-   "dist": [
-    "Half",
-    "10K",
-    "5K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "뚝섬한강공원 수변무대",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
   },
   {
    "id": "rr41477",
@@ -8574,23 +8539,6 @@
    "enrichedAt": "2026-10-06"
   },
   {
-   "id": "2bb80310",
-   "date": "2026-10-25",
-   "name": "용감한 쿠키 Run in 서울",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "서울",
-   "region": "서울",
-   "place": "어린이대공원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "open",
-   "kind": "로드"
-  },
-  {
    "id": "rr41811",
    "date": "2026-10-25",
    "name": "울산 런 페스타 (U-RUN)",
@@ -8654,23 +8602,6 @@
    "kind": "로드",
    "fetchedWith": "browser",
    "enrichedAt": "2026-10-06"
-  },
-  {
-   "id": "349325fa",
-   "date": "2026-10-25",
-   "name": "쥬라기파크 런",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "경기",
-   "region": "경기·인천",
-   "place": "하남 미사경정공원",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "open",
-   "kind": "로드"
   },
   {
    "id": "rr41882",
@@ -12517,26 +12448,6 @@
    "kind": "로드"
   },
   {
-   "id": "rr41642",
-   "date": "2027-01-17",
-   "name": "광주 무등산트레일",
-   "dist": [
-    "20K",
-    "12K"
-   ],
-   "sido": "광주",
-   "region": "전라",
-   "place": "증심사버스종점 표지석앞",
-   "host": "파브코리아/명품",
-   "phone": "010-3526-9120",
-   "site": "http://www.mtrailrun.kr/",
-   "status": null,
-   "kind": "트레일",
-   "fetchedWith": "browser",
-   "enrichedBy": "text",
-   "enrichedAt": "2026-12-23"
-  },
-  {
    "id": "rr42064",
    "date": "2027-01-23",
    "name": "2027 똥바람 알통구보대회",
@@ -13068,9 +12979,9 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "07:00",
    "poster": "posters/rr42066.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-24"
   },
   {
@@ -13138,8 +13049,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42059.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42059.webp",
    "enrichedAt": "2026-12-24"
   },
   {
@@ -13180,6 +13091,25 @@
    "enrichedBy": "text",
    "poster": "posters/rr41958.webp",
    "enrichedAt": "2026-12-19"
+  },
+  {
+   "id": "rr41642",
+   "date": "2027-03-07",
+   "name": "서울 관악산트레일",
+   "dist": [
+    "14K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "낙성공원동상앞(낙성대로77)",
+   "host": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "트레일",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-23"
   },
   {
    "id": "rr42016",
@@ -13294,7 +13224,9 @@
    "date": "2027-03-14",
    "name": "2027성주참외전국마라톤",
    "dist": [
-    "추후안내"
+    "Half",
+    "10K",
+    "5K"
    ],
    "sido": "기타",
    "region": "기타",
@@ -13610,13 +13542,13 @@
    "status": "soon",
    "kind": "로드",
    "fetchedWith": "browser",
+   "enrichedBy": "text",
    "price": {
     "5km": 30000,
     "10km": 50000
    },
    "regStart": "2026-12-28",
    "regEnd": "2027-02-19",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-24"
   },
   {
@@ -13725,12 +13657,12 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
+   "enrichedBy": "text",
    "price": {
     "5km": 30000,
     "10km": 40000
    },
    "poster": "posters/rr42062.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-24"
   },
   {
@@ -13750,8 +13682,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "poster": "posters/rr42058.webp",
    "enrichedBy": "text",
+   "poster": "posters/rr42058.webp",
    "enrichedAt": "2026-12-24"
   },
   {
@@ -14069,10 +14001,10 @@
    "status": "closed",
    "kind": "울트라",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regStart": "2026-01-10",
    "regEnd": "2026-03-31",
    "poster": "posters/rr42054.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-24"
   },
   {
