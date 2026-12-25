@@ -1,11 +1,11 @@
-2026-12-24 11:00 실행
+2026-12-25 10:54 실행
 roadrun 2026: 응답 893,436바이트, 표 행 1266개
 roadrun 2026: 612개
-roadrun 2027: 응답 169,943바이트, 표 행 242개
+roadrun 2027: 응답 169,809바이트, 표 행 242개
 roadrun 2027: 100개
    중간 저장 완료: 대회 목록 업데이트
 ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 진행
-상세 정리 대상 38개 중 38개 진행
+상세 정리 대상 32개 중 32개 진행
  - 2027-01-10 2027 전마협 새해 동계 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -14,8 +14,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-01-23 2027 똥바람 알통구보대회
-   일반 접속 실패: <HTTPError 403: 'Forbidden'> → 브라우저로 다시
  - 2027-01-31 2027 평창 대관령 알몸마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -40,10 +38,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-03-01 3·1절 108주년 기념 마라톤
-   → startTime, poster
- - 2027-03-06 김해 부추 마라톤
-   → poster
  - 2027-03-07 2027 무주 반딧불 하프 마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -60,16 +54,10 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-04-03 2027 제2회 영암벚꽃전국마라톤대회
-   → price, regStart
  - 2027-04-04 2027 서울봄꽃레이스
-   일반 접속 실패: ConnectionResetError(104, 'Connection reset by peer') → 브라우저로 다시
-   브라우저로도 실패: Error('Page.goto: net::ERR_CONNECTION_RESET at http://www.xn--js0b99nl8d01ed7b48jylb.kr/\nCall log:\
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://www.xn--js0
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-04-04 국립창원대&MBC경남 제3회 벚꽃마라톤
-   → price, poster
- - 2027-04-10 2027 성남 런 페스티벌(예정)
-   → poster
  - 2027-04-10 2027 월드런 마라톤 페스타
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://mara1080.co
@@ -82,8 +70,6 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
    브라우저로도 실패: Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at http://https//mara1080.com/event/8f263431-f721-425d-
    실패: RuntimeError('페이지를 읽지 못함')
- - 2027-04-23 제18회 성지순례222 울트라마라톤
-   → regStart, poster
  - 2027-04-24 2027 서천마라톤
    일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://scrun.co.kr
@@ -105,8 +91,8 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://amarunsb.co
    실패: RuntimeError('페이지를 읽지 못함')
  - 2027-06-12 2027 제24회 빛고을울트라마라톤
-   일반 접속 실패: ConnectionResetError(104, 'Connection reset by peer') → 브라우저로 다시
-   브라우저로도 실패: Error('Page.goto: net::ERR_CONNECTION_RESET at http://gj100k.org/\nCall log:\n  - navigating to "htt
+   일반 접속 실패: URLError(TimeoutError('timed out')) → 브라우저로 다시
+   브라우저로도 실패: TimeoutError('Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to "http://gj100k.org/
    실패: RuntimeError('페이지를 읽지 못함')
  - 2026-12-28 대회취소
    일반 접속 실패: URLError(gaierror(-3, 'Temporary failure in name resolution')) → 브라우저로 다시
@@ -130,5 +116,7 @@ ANTHROPIC_API_KEY 없음 → 홈페이지 글에서 직접 찾는 방식으로 �
    → regStart
  - 2027-03-28 제34회 315마라톤
    브라우저로도 실패: TimeoutError('Page.inner_text: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("body")
+ - 2027-04-11 2027 인천k-마라톤
+   → poster
 KAKAO_REST_KEY 없음 → 좌표 변환 건너뜀
-저장 완료: 746개 대회
+저장 완료: 742개 대회
