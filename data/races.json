@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "count": 742,
  "races": [
   {
@@ -13043,7 +13043,7 @@
    "sido": "경남",
    "region": "경상",
    "place": "김해대동생태체육공원 축구장",
-   "host": "김해대동면체육회, 전국러닝협회",
+   "host": "김해대동체육회, 전국러닝협회",
    "phone": "042-710-2058",
    "site": "http://www.gimhae-buchu.kr/",
    "status": null,
@@ -13615,7 +13615,7 @@
    "place": "신정교하부육상트랙구장",
    "host": "(사)대한생활체육마라톤협회",
    "phone": "00-1644-4219",
-   "site": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+   "site": "http://www.xn--js0b99nl8d01ed7b48jylb.kr:9002/",
    "status": null,
    "kind": "로드"
   },
