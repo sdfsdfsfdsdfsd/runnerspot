@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "count": 742,
  "races": [
   {
@@ -12255,26 +12255,6 @@
    "regEnd": "2026-11-27"
   },
   {
-   "id": "rr41787",
-   "date": "2026-12-27",
-   "name": "경주 통포트레일",
-   "dist": [
-    "10K",
-    "18K"
-   ],
-   "sido": "전북",
-   "region": "전라",
-   "place": "경주남산 통일전주차장",
-   "host": "명품트레일런",
-   "phone": "010-3526-9120",
-   "site": "http://www.mtrailrun.kr/",
-   "status": null,
-   "kind": "트레일",
-   "fetchedWith": "browser",
-   "enrichedBy": "text",
-   "enrichedAt": "2026-12-23"
-  },
-  {
    "id": "rr41806",
    "date": "2026-12-28",
    "name": "대회취소",
@@ -12893,6 +12873,26 @@
    "enrichedAt": "2026-12-09"
   },
   {
+   "id": "rr41787",
+   "date": "2027-02-28",
+   "name": "부산 회동호트레일",
+   "dist": [
+    "20K",
+    "12K"
+   ],
+   "sido": "부산",
+   "region": "경상",
+   "place": "선한청지기교회앞 소공원",
+   "host": "명품트레일런",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "트레일",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-23"
+  },
+  {
    "id": "rr42019",
    "date": "2027-02-28",
    "name": "전북특별자치도 3.1절 마라톤",
@@ -13015,7 +13015,8 @@
    "dist": [
     "Half",
     "10K",
-    "5K"
+    "5K",
+    "32 K"
    ],
    "sido": "서울",
    "region": "서울",
