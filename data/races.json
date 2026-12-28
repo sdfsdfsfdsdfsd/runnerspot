@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "count": 742,
  "races": [
   {
@@ -13527,32 +13527,6 @@
    "kind": "로드"
   },
   {
-   "id": "rr42060",
-   "date": "2027-04-03",
-   "name": "2027 제2회 영암벚꽃전국마라톤대회",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "기타",
-   "region": "기타",
-   "place": "왕인박사유적지 일원",
-   "host": "영암군,영암군체육회",
-   "phone": "00-1600-4525",
-   "site": "http://yeongamrun.kr/",
-   "status": "soon",
-   "kind": "로드",
-   "fetchedWith": "browser",
-   "enrichedBy": "text",
-   "price": {
-    "5km": 30000,
-    "10km": 50000
-   },
-   "regStart": "2026-12-28",
-   "regEnd": "2027-02-19",
-   "enrichedAt": "2026-12-24"
-  },
-  {
    "id": "rr42013",
    "date": "2027-04-03",
    "name": "버닝런 2027",
@@ -13601,6 +13575,32 @@
    "startTime": "11:00",
    "poster": "posters/rr41997.webp",
    "enrichedAt": "2026-12-22"
+  },
+  {
+   "id": "rr42060",
+   "date": "2027-04-03",
+   "name": "제2회 영암벚꽃전국마라톤대회",
+   "dist": [
+    "10K",
+    "5K"
+   ],
+   "sido": "기타",
+   "region": "기타",
+   "place": "왕인박사유적지 일원",
+   "host": "영암군,영암군체육회",
+   "phone": "00-1600-4525",
+   "site": "http://yeongamrun.kr/",
+   "status": "open",
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "price": {
+    "5km": 30000,
+    "10km": 50000
+   },
+   "regStart": "2026-12-28",
+   "regEnd": "2027-02-19",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr42065",
