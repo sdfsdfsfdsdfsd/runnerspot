@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "count": 742,
  "races": [
   {
@@ -13538,7 +13538,7 @@
    "sido": "서울",
    "region": "서울",
    "place": "한강공원 여의도 너른들판",
-   "host": "(주)비즈한국",
+   "host": "비즈한국(일요신문사)",
    "phone": "070-7706-1011",
    "site": "http://www.burningrun.co.kr",
    "status": "soon",
@@ -14425,7 +14425,7 @@
   {
    "id": "rr42003",
    "date": "2027-08-15",
-   "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
+   "name": "제40회UTMBINDEX/ITRA지리산트레킹",
    "dist": [
     "48K",
     "40K",
