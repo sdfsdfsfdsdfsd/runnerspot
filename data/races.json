@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "count": 742,
+ "updated": "2026-12-30",
+ "count": 749,
  "races": [
   {
    "id": "rr41182",
@@ -12428,24 +12428,6 @@
    "kind": "로드"
   },
   {
-   "id": "rr42064",
-   "date": "2027-01-23",
-   "name": "2027 똥바람 알통구보대회",
-   "dist": [
-    "6.32K"
-   ],
-   "sido": "강원",
-   "region": "강원",
-   "place": "철원군 승일공원 일원",
-   "host": "(재)철원문화재단",
-   "phone": "031-821-9902",
-   "site": "http://winterrun.co.kr",
-   "status": null,
-   "kind": "로드",
-   "fetchedWith": "browser",
-   "enrichedAt": "2026-12-24"
-  },
-  {
    "id": "rr41957",
    "date": "2027-01-23",
    "name": "2027 북극곰 마라톤",
@@ -12514,6 +12496,24 @@
    "startTime": "08:30",
    "poster": "posters/rr41987.webp",
    "enrichedAt": "2026-12-18"
+  },
+  {
+   "id": "rr42064",
+   "date": "2027-01-30",
+   "name": "2027 똥바람 알통구보대회",
+   "dist": [
+    "6.32K"
+   ],
+   "sido": "강원",
+   "region": "강원",
+   "place": "철원군 승일공원 일원",
+   "host": "(재)철원문화재단",
+   "phone": "031-821-9902",
+   "site": "http://winterrun.co.kr",
+   "status": null,
+   "kind": "로드",
+   "fetchedWith": "browser",
+   "enrichedAt": "2026-12-24"
   },
   {
    "id": "rr41993",
@@ -12846,6 +12846,24 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "enrichedAt": "2026-12-29"
+  },
+  {
+   "id": "rr42077",
+   "date": "2027-02-28",
+   "name": "2027 이순신 기부런 페스타",
+   "dist": [
+    "10K",
+    "5K",
+    "걷기"
+   ],
+   "sido": "충남",
+   "region": "충청",
+   "place": "충남 현충사",
+   "host": "주식회사 오소컴퍼니",
+   "phone": "010-4985-5878",
+   "site": "http://asanrun.imweb.me",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41976",
@@ -13394,6 +13412,25 @@
    "enrichedAt": "2026-12-08"
   },
   {
+   "id": "rr42073",
+   "date": "2027-03-27",
+   "name": "2027 봄바람 유러닝페스타",
+   "dist": [
+    "10K",
+    "5K",
+    "4인1조단체전",
+    "커플런"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "경기도 남양주시 도농체육공원",
+   "host": "유러닝페스타 운영위원회",
+   "phone": "010-8017-1833",
+   "site": "http://urfesta.com/2027/",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr42009",
    "date": "2027-03-27",
    "name": "제12회 김대중 평화 마라톤",
@@ -13788,7 +13825,7 @@
    "host": "부안군육상연맹",
    "phone": "010-0625-9898",
    "site": "http://buan.myrunup.kr",
-   "status": "soon",
+   "status": "open",
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
@@ -13823,6 +13860,24 @@
    "enrichedBy": "text",
    "poster": "posters/rr41970.webp",
    "enrichedAt": "2026-12-25"
+  },
+  {
+   "id": "rr42070",
+   "date": "2027-04-11",
+   "name": "제20회 영남일보 국제 하프마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "대구",
+   "region": "경상",
+   "place": "대구스타디움",
+   "host": "영남일보",
+   "phone": "00-1600-3949",
+   "site": "http://ynmarathon.kr",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42037",
@@ -13865,6 +13920,24 @@
    "site": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr42068",
+   "date": "2027-04-17",
+   "name": "제4회 아산신정호 트레일",
+   "dist": [
+    "100K",
+    "45K",
+    "25K"
+   ],
+   "sido": "충남",
+   "region": "충청",
+   "place": "아산신정호 국민관광지",
+   "host": "아산신정호트레일런조직위",
+   "phone": "010-2412-5294",
+   "site": "http://astrail.kr",
+   "status": null,
+   "kind": "트레일"
   },
   {
    "id": "rr41930",
@@ -14050,6 +14123,24 @@
    "kind": "로드"
   },
   {
+   "id": "rr42071",
+   "date": "2027-04-25",
+   "name": "2027 제1회 안동낙동강마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "경북",
+   "region": "경상",
+   "place": "안동 탈춤공원",
+   "host": "안동시육상연맹",
+   "phone": "00-1600-3949",
+   "site": "http://andong.dnk.kr",
+   "status": null,
+   "kind": "로드"
+  },
+  {
    "id": "rr41971",
    "date": "2027-04-25",
    "name": "2027 통일기원포항마라톤",
@@ -14108,6 +14199,24 @@
    "regEnd": "2027-03-10",
    "poster": "posters/rr42028.webp",
    "enrichedAt": "2026-12-17"
+  },
+  {
+   "id": "rr42069",
+   "date": "2027-05-08",
+   "name": "대전 디트레일레이스 스프링 인 대덕",
+   "dist": [
+    "10K",
+    "50K",
+    "28K"
+   ],
+   "sido": "대전",
+   "region": "충청",
+   "place": "대덕구 장동 계족산 황토길입구",
+   "host": "사단법인 대전산악연맹",
+   "phone": "042-544-3809",
+   "site": "http://dtrail.co.kr",
+   "status": null,
+   "kind": "트레일"
   },
   {
    "id": "rr42048",
@@ -14476,6 +14585,25 @@
    "site": "http://www.isunshintrail.com/",
    "status": null,
    "kind": "트레일"
+  },
+  {
+   "id": "rr42076",
+   "date": "2027-10-09",
+   "name": "이봉주 보스턴제패기념 제27회 홍성마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K",
+    "10K커플런"
+   ],
+   "sido": "충남",
+   "region": "충청",
+   "place": "홍주 종합경기장",
+   "host": "홍성군체육회",
+   "phone": "02-2467-4488",
+   "site": "http://amarunhs.com",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr41236",
