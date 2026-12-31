@@ -12345,7 +12345,7 @@
    "regStart": "2026-11-14",
    "regEnd": "2026-12-31",
    "poster": "posters/rr41975.webp",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41944",
@@ -12605,7 +12605,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41988",
@@ -12810,7 +12810,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2026-12-29"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr42077",
@@ -12857,7 +12857,7 @@
    "regStart": "2026-11-17",
    "regEnd": "2027-01-20",
    "poster": "posters/rr41976.webp",
-   "enrichedAt": "2026-12-09"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41787",
@@ -13119,7 +13119,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41949",
@@ -13183,7 +13183,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41981",
@@ -13314,7 +13314,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr42046",
@@ -13424,7 +13424,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr42007",
@@ -13517,7 +13517,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41875",
@@ -13855,7 +13855,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr42037",
@@ -14125,7 +14125,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2026-12-30"
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr41971",
@@ -14265,7 +14265,10 @@
    "phone": "010-3526-9120",
    "site": "http://www.mtrailrun.kr/",
    "status": null,
-   "kind": "울트라"
+   "kind": "울트라",
+   "fetchedWith": "browser",
+   "enrichedBy": "text",
+   "enrichedAt": "2026-12-31"
   },
   {
    "id": "rr42044",
