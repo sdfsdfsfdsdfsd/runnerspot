@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "count": 749,
  "races": [
   {
@@ -8651,24 +8651,6 @@
    "enrichedAt": "2026-10-29"
   },
   {
-   "id": "855c1cc6",
-   "date": "2026-10-31",
-   "name": "2026 대청호 오백리길 걷기대회",
-   "dist": [
-    "10K",
-    "1.5K",
-    "4K"
-   ],
-   "sido": "대전",
-   "region": "충청",
-   "place": "금강 로하스 대청공원 동광장",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
-  },
-  {
    "id": "rr41740",
    "date": "2026-10-31",
    "name": "2026 오티즘 레이스",
@@ -8713,23 +8695,6 @@
    "regStart": "2026-02-01",
    "poster": "posters/rr41809.webp",
    "enrichedAt": "2026-10-27"
-  },
-  {
-   "id": "4703efab",
-   "date": "2026-10-31",
-   "name": "경주 보문 나이트런",
-   "dist": [
-    "10K",
-    "5K"
-   ],
-   "sido": "경북",
-   "region": "경상",
-   "place": "경주 보문 보덕동 행정복지센터 옆 헬기장",
-   "host": null,
-   "phone": null,
-   "site": null,
-   "status": "closed",
-   "kind": "로드"
   },
   {
    "id": "rr41795",
@@ -13434,9 +13399,9 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "09:00",
    "poster": "posters/rr42073.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -13888,8 +13853,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "startTime": "08:00",
    "enrichedBy": "text",
+   "startTime": "08:00",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -13937,7 +13902,7 @@
   {
    "id": "rr42068",
    "date": "2027-04-17",
-   "name": "제4회 아산신정호 트레일",
+   "name": "제4회 아산신정호 울트라 트레일런",
    "dist": [
     "100K",
     "45K",
@@ -13952,9 +13917,9 @@
    "status": null,
    "kind": "트레일",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "10:00",
    "poster": "posters/rr42068.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -14158,8 +14123,8 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "startTime": "08:00",
    "enrichedBy": "text",
+   "startTime": "08:00",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -14240,11 +14205,11 @@
    "status": "soon",
    "kind": "트레일",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "regStart": "2027-05-08",
    "regEnd": "2027-10-22",
    "startTime": "15:00",
    "poster": "posters/rr42069.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -14285,6 +14250,22 @@
    "site": "http://soaam.runningdr.co.kr",
    "status": null,
    "kind": "로드"
+  },
+  {
+   "id": "rr42079",
+   "date": "2027-05-15",
+   "name": "FAAB 한강 브릿지런",
+   "dist": [
+    "65K"
+   ],
+   "sido": "서울",
+   "region": "서울",
+   "place": "구리 한강 시민공원",
+   "host": "파브코리아",
+   "phone": "010-3526-9120",
+   "site": "http://www.mtrailrun.kr/",
+   "status": null,
+   "kind": "울트라"
   },
   {
    "id": "rr42044",
@@ -14543,9 +14524,9 @@
    "status": null,
    "kind": "트레일",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "11:00",
    "poster": "posters/rr42000.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2026-12-30"
   },
   {
@@ -14619,6 +14600,24 @@
    "site": "http://www.isunshintrail.com/",
    "status": null,
    "kind": "트레일"
+  },
+  {
+   "id": "rr42078",
+   "date": "2027-09-26",
+   "name": "제20회 가평자라섬 전국 마라톤",
+   "dist": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "sido": "경기",
+   "region": "경기·인천",
+   "place": "가평자라섬 행사장",
+   "host": "가평군체육회, 세계일보",
+   "phone": "02-2467-4488",
+   "site": "http://gprun.com/",
+   "status": null,
+   "kind": "로드"
   },
   {
    "id": "rr42076",
