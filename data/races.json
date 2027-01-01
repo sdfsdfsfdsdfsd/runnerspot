@@ -3594,7 +3594,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41988",
@@ -3672,7 +3672,7 @@
    "fetchedWith": "browser",
    "enrichedBy": "text",
    "poster": "posters/rr42035.webp",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41878",
@@ -4006,7 +4006,7 @@
    "enrichedBy": "text",
    "regStart": "2027-02-28",
    "poster": "posters/rr42039.webp",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42059",
@@ -4108,7 +4108,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41949",
@@ -4172,7 +4172,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41981",
@@ -4303,7 +4303,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42046",
@@ -4345,7 +4345,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41626.webp",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42020",
@@ -4413,7 +4413,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42007",
@@ -4506,7 +4506,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41875",
@@ -4618,7 +4618,10 @@
    "phone": "02-6052-0221",
    "site": "http://marathon-mbnsj.com",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42065",
@@ -4761,7 +4764,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr42034.webp",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42041",
@@ -4862,7 +4865,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42037",
@@ -4886,7 +4889,7 @@
    "regStart": "2027-04-04",
    "regEnd": "2026-09-11",
    "poster": "posters/rr42037.webp",
-   "enrichedAt": "2026-12-10"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42050",
@@ -5132,7 +5135,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2026-12-31"
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr41971",
@@ -5187,7 +5190,12 @@
    "phone": "02-2135-1297",
    "site": "http://k-player.or.kr/goyang2027",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "startTime": "08:00",
+   "poster": "posters/rr42080.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-01"
   },
   {
    "id": "rr42028",
