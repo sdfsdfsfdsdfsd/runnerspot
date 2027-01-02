@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "count": 262,
  "races": [
   {
@@ -5192,9 +5192,9 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
+   "enrichedBy": "text",
    "startTime": "08:00",
    "poster": "posters/rr42080.webp",
-   "enrichedBy": "text",
    "enrichedAt": "2027-01-01"
   },
   {
