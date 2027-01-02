@@ -3594,7 +3594,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-14",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41988",
@@ -3649,7 +3649,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42035",
@@ -3730,12 +3730,18 @@
    "host": "(사)한국마라톤연맹",
    "phone": "02-2647-4488",
    "site": "http://dkrun.co.kr",
-   "status": null,
+   "status": "closed",
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41631.webp",
-   "enrichedAt": "2026-10-06"
+   "enrichedAt": "2027-01-02",
+   "price": {
+    "5km": 65000,
+    "하프": 60000
+   },
+   "regStart": "2026-12-15",
+   "regEnd": "2026-12-09"
   },
   {
    "id": "rr41983",
@@ -3755,7 +3761,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "browser",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42015",
@@ -4108,7 +4114,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-02-28",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41949",
@@ -4172,7 +4178,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41981",
@@ -4194,7 +4200,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "poster": "posters/rr41981.webp",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42005",
@@ -4281,7 +4287,7 @@
    "enrichedBy": "text",
    "regStart": "2027-03-07",
    "poster": "posters/rr42010.webp",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41995",
@@ -4303,7 +4309,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "09:00",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42046",
@@ -4413,7 +4419,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "regStart": "2027-03-21",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42007",
@@ -4487,7 +4493,7 @@
    "enrichedBy": "text",
    "startTime": "09:00",
    "poster": "posters/rr41980.webp",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41974",
@@ -4506,7 +4512,7 @@
    "status": null,
    "kind": "로드",
    "fetchedWith": "http",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41875",
@@ -4621,7 +4627,7 @@
    "kind": "로드",
    "fetchedWith": "http",
    "enrichedBy": "text",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42065",
@@ -4865,7 +4871,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42037",
@@ -5049,7 +5055,7 @@
    "enrichedBy": "text",
    "regEnd": "2026-11-01",
    "poster": "posters/rr41627.webp",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42054",
@@ -5113,7 +5119,12 @@
    "phone": "02-2647-4488",
    "site": "http://scrun.co.kr/",
    "status": null,
-   "kind": "로드"
+   "kind": "로드",
+   "fetchedWith": "http",
+   "startTime": "08:30",
+   "poster": "posters/rr42055.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42071",
@@ -5135,7 +5146,7 @@
    "fetchedWith": "http",
    "enrichedBy": "text",
    "startTime": "08:00",
-   "enrichedAt": "2027-01-01"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr41971",
@@ -5281,8 +5292,14 @@
    "host": "{사}소아암환우돕기 조직위",
    "phone": "02-2647-4488",
    "site": "http://soaam.runningdr.co.kr",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-01-18",
+   "regEnd": "2027-02-22",
+   "poster": "posters/rr41907.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42079",
@@ -5341,8 +5358,14 @@
    "host": "(사)소아암환우돕기 마라조직위",
    "phone": "02-2647-4488",
    "site": "http://soaam.runningdr.co.kr/",
-   "status": null,
-   "kind": "로드"
+   "status": "soon",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-01-18",
+   "regEnd": "2027-02-22",
+   "poster": "posters/rr41967.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42047",
@@ -5435,7 +5458,7 @@
    "regStart": "2027-05-16",
    "regEnd": "2027-01-03",
    "poster": "posters/rr42038.webp",
-   "enrichedAt": "2026-12-11"
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42011",
@@ -5480,8 +5503,15 @@
    "host": "(사)한국마라톤협회",
    "phone": "02-2647-4488",
    "site": "http://amarunsb.com/",
-   "status": null,
-   "kind": "로드"
+   "status": "closed",
+   "kind": "로드",
+   "fetchedWith": "http",
+   "regStart": "2027-01-25",
+   "regEnd": "2026-12-28",
+   "startTime": "07:30",
+   "poster": "posters/rr41968.webp",
+   "enrichedBy": "text",
+   "enrichedAt": "2027-01-02"
   },
   {
    "id": "rr42017",
